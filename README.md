@@ -1,1 +1,15 @@
 # reels-istorie
+
+Materialele și lista de postări pentru pagina de Facebook „Ionuț Costache AI”.
+
+- `media/`: videoclipuri și imagini
+- `coada.json`: lista de postări, în ordinea publicării
+
+## Stări
+- `de_aprobat`: nu se publică
+- `aprobat`: urmează la rând
+- `in_curs`: publicare începută; nu se reia fără verificare pe pagină
+- `publicat`: a apărut pe pagină
+
+Doar Ionuț schimbă o postare din `de_aprobat` în `aprobat`. Se publică cel mult una pe zi.
+Proiectul e gândit să fie public: fără parole, chei sau date personale.

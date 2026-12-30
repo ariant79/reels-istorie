@@ -9,6 +9,7 @@ Materialele și lista de postări pentru pagina de Facebook „Ionuț Costache A
 - `de_aprobat`: nu se publică
 - `aprobat`: urmează la rând
 - `in_curs`: publicare începută; nu se reia fără verificare pe pagină
+- `programat`: e deja programată pe Facebook; agentul o ignoră
 - `publicat`: a apărut pe pagină
 
 Doar Ionuț schimbă o postare din `de_aprobat` în `aprobat`. Se publică cel mult una pe zi.

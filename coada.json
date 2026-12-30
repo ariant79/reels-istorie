@@ -1,7 +1,7 @@
 {
   "pagina_id": "1308825922313627",
   "pagina": "Ionuț Costache AI",
-  "ora": "19:00 Europe/Bucharest",
+  "ora": "în jur de 19:00 Europe/Bucharest",
   "zile_fara_postare": [
     "2027-01-01"
   ],
@@ -11,10 +11,10 @@
       "tip": "reel",
       "fisier": "media/reel-03-regi-si-oameni-de-stat.mp4",
       "ai": true,
-      "stare": "de_aprobat",
+      "stare": "publicat",
       "data_minima": null,
-      "publicat_la": null,
-      "link": null,
+      "publicat_la": "2026-12-30T06:05:25+0000",
+      "link": "https://www.facebook.com/reel/1646187077542301/",
       "descriere": "Născut aici. Mort acolo. Cine e? 👑🇷🇴\n\nEdiția Regi și oameni de stat: 5 nume care au condus România, câte 5 secunde pentru fiecare. Urmărește harta, ghicește numele și ține scorul!\n\nCâți ai nimerit din 5? Scrie în comentarii 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#istorie #romania #regi #quiz #culturagenerala #AI #Claude"
     }
   ]

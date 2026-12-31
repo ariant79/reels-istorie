@@ -33,11 +33,44 @@
       "tip": "imagine",
       "fisier": "media/s-a-intamplat-azi-30-decembrie.jpg",
       "ai": true,
-      "stare": "programat",
+      "stare": "publicat",
       "data_minima": "2026-12-30",
       "publicat_la": "2026-12-30T19:30:00+02:00",
       "link": "https://www.facebook.com/1308825922313627_122141280999469200",
       "descriere": "S-a întâmplat pe 30 decembrie 📅\n\nÎn aceeași zi, în ani diferiți: un rege obligat să abdice, primul metrou din Asia și contractul din care s-a născut Oltcitul.\n\nAți avut Oltcit în familie? Povestiți în comentarii 👇\n\nImagine realizată cu ajutorul lui Claude.\n\n#santamplatazi #istorie #romania #30decembrie #regelemihai #oltcit #AI"
+    },
+    {
+      "id": "zi-0102-radu",
+      "tip": "reel",
+      "fisier": "media/reel-09-radu-de-la-afumati.mp4",
+      "ai": true,
+      "stare": "de_aprobat",
+      "data_minima": "2027-01-02",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "2 ianuarie 1529: un domnitor român este ucis la Râmnicu Vâlcea. Cine e? ⚔️\n\nIndiciu: piatra lui de mormânt amintește 20 de bătălii. L-ai ghicit? Scrie în comentarii 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#santamplatazi #istorie #romania #2ianuarie #quiz #AI #Claude"
+    },
+    {
+      "id": "ep07-nadia",
+      "tip": "reel",
+      "fisier": "media/reel-07-nadia-comaneci.mp4",
+      "ai": true,
+      "stare": "de_aprobat",
+      "data_minima": "2027-01-03",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "Născută aici. Legendă acolo. Cine e? 🇷🇴\n\nLa 14 ani a făcut ceva pentru care tabela nu era pregătită. Ai 4 secunde! Scrie în comentarii dacă ai ghicit-o înainte de indiciu 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#istorie #romania #sport #quiz #culturagenerala #AI #Claude"
+    },
+    {
+      "id": "ep08-brancusi",
+      "tip": "reel",
+      "fisier": "media/reel-08-constantin-brancusi.mp4",
+      "ai": true,
+      "stare": "de_aprobat",
+      "data_minima": "2027-01-04",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "A pornit pe jos spre Paris și a schimbat arta lumii. Cine e? 🥾\n\nAi 4 secunde. L-ai ghicit înainte de indiciu? Scrie în comentarii 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#istorie #romania #arta #quiz #culturagenerala #AI #Claude"
     }
   ]
 }

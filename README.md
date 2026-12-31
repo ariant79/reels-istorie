@@ -14,3 +14,7 @@ Materialele și lista de postări pentru pagina de Facebook „Ionuț Costache A
 
 Doar Ionuț schimbă o postare din `de_aprobat` în `aprobat`. Se publică cel mult una pe zi.
 Proiectul e gândit să fie public: fără parole, chei sau date personale.
+
+## Seria zilnică și rezervele
+- `zi`: postarea e legată de o zi anume și se publică doar în acea zi. Dacă ziua a trecut, nu se mai publică.
+- `rezerva: true`: se publică numai în zilele fără o postare aprobată cu `zi` egală cu data de azi.

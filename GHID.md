@@ -4,18 +4,47 @@ Reel-uri zilnice de tip „Cine e?” pe hartă cusută, pentru pagina de Facebo
 
 ## Reguli stabilite de Ionuț
 - Nimic nu se publică fără „Aprobat” de la el, pentru fiecare fișier. O variantă nouă înseamnă o aprobare nouă.
-- Cel mult o postare pe zi, seara.
+- Cel mult o postare pe zi, seara. Story-ul din zilele foarte importante nu se numără.
+- Imaginile „S-a întâmplat azi” nu se mai fac zilnic și nu se mai pun în feed (hotărât pe 1 ianuarie 2027: 37 și 33 de vizualizări, 0 reacții). Se face o imagine doar în zilele foarte importante (ex. 24 ianuarie, 1 Decembrie), doar la Story, cu „Aprobat” separat. Ziua are oricum reel cu personaj.
 - Eticheta „conținut creat cu AI” trebuie activată.
 - De preferat personalități române; se acceptă și străini.
 - Datele istorice se verifică în două surse. Dacă sursele diferă, i se spune.
 - Fără portrete realiste sau fotografii ale oamenilor: pe fișă apare un simbol cusut.
+- Hashtagul seriei zilnice se scrie `#saintamplatazi` (nu `#santamplatazi`).
+- Toate reel-urile pleacă cu coperta standard a seriei, pe ambele rețele (aprobată pe 1 ianuarie 2027). Se schimbă doar data; la rezerve, tema („din sport”, „din artă”).
 - Răspunsuri în română, scurte.
+
+## Planul de conținut (confirmat de Ionuț pe 1 ianuarie, valabil din 10 ianuarie)
+- **Scop:** distribuiri, apoi urmăritori. **Public:** românul obișnuit, 30–60 de ani. Cam 80% subiecte din România.
+- **Ton:** povestitor cu umor cald; titlul promite doar ce arată reel-ul. Legendele se marchează ca legende.
+- **Linia roșie:** tragediile și crimele doar sobru, niciodată ca quiz; fără politicieni în viață; fără postări care stârnesc certuri etnice sau religioase. Viața cotidiană din comunism, da.
+- **Rubrici:** luni, miercuri, vineri „Cine e?”; marți „Ce e asta?” (obiect); joi „De unde vine?” (mâncare, cuvânt, obicei); sâmbătă „Cum era?” (viața de altădată); duminică, rubrica cea mai bună a săptămânii, cu subiect nou. O dată istorică puternică poate lua locul rubricii, tot cu un reel cu personaj; altfel, legătura cu ziua nu e obligatorie.
+- **Primul cadru:** un cârlig pe două rânduri (câmpul `carlig` din `episoade.json`), nu data. Data stă pe copertă și în descriere.
+- **Durata:** jocurile scurte, după testul 11/14 s; „De unde vine?” și „Cum era?” 15–20 s.
+- **Stil:** univers cusut la toate rubricile, fără fotografii.
+- **Comentariul:** o întrebare despre amintiri. Fără „scrie DA/NU”, „distribuie”, „etichetează”.
+- **Surse:** două, dintre care una serioasă (dicționar, muzeu, academie, carte), trecute în descriere. Dacă se contrazic: „cel mai probabil” sau alt subiect.
+- **Semnătura:** „Realizat cu AI”, la finalul descrierii.
+- **Aprobarea:** lotul săptămânii se trimite vinerea; „Aprobat tot” acoperă Facebook și Instagram.
+- **Măsurarea:** la 48 de ore: distribuiri la 1.000 de vizualizări, urmăritori noi, timp mediu. Pe 1 februarie se scoate rubrica cea mai slabă.
+- Reel-urile din 2–9 ianuarie rămân cum au fost aprobate. Primul lot: `claude/LOT-10-16-IANUARIE.md` (în proiectul Claude, nu în acest depozit).
 
 ## Cum se publică
 Task programat „Postare zilnică pe Facebook”, zilnic la 18:32 (Europe/Bucharest). Citește `coada.json` de pe ramura main:
 1. întâi postarea `aprobat` cu `zi` = data de azi;
 2. dacă nu există, prima rezervă aprobată (fără `zi`, cu `data_minima` cel târziu azi);
-3. în zilele din `zile_fara_postare` nu publică.
+3. în zilele din `zile_fara_postare` nu publică;
+4. apoi, pe Instagram, reel-ul cu `zi` = azi și `instagram.stare` = `aprobat`, doar pe @firul.istoriei2027;
+5. dacă postarea are câmpul `comentariu`, îl pune ca prim comentariu pe ambele rețele. Fixarea o face Ionuț;
+6. din 6 ianuarie 2027 (aprobat de Ionuț pe 1 ianuarie), reel-ul de Instagram pleacă cu invitație Collab către contul personal al lui Ionuț (`collaborators`). Dacă invitația dă eroare, reel-ul se publică fără ea. Raportul începe cu ce are de făcut Ionuț: să accepte invitația. Distribuirea pe profilul personal de Facebook începe din 10 ianuarie și o cere „Ecoul”. Pe profilul personal de Facebook nu se poate publica prin API;
+7. coperta din câmpul `coperta` (`media/coperti/`): pe Instagram pleacă odată cu reel-ul (`cover_url`), pe Facebook se pune imediat după publicare (`FACEBOOK_SET_VIDEO_THUMBNAIL`). Dacă dă eroare, reel-ul rămâne publicat și raportul o spune. Prima încercare reală: 2 ianuarie.
+
+### Agentul „Ecoul” (creat și aprobat pe 1 ianuarie 2027)
+Task programat „Ecoul: distribuire și cifre”, zilnic la 19:10. Doar citește rețelele; nu publică, nu comentează, nu trimite nimic.
+- Până pe 9 ianuarie: verifică reel-ul, coperta și comentariul; notează cifrele la 48 de ore în `ecoul/cifre.json`.
+- Din 10 ianuarie: propune distribuirea pe profilul personal și în cel mult două grupuri pe reel (același grup cel mult o dată la 7 zile), cu texte gata scrise. Ionuț trimite, spunând deschis că e pagina lui. Muzee și presă locală: cel mult o dată pe săptămână.
+- Lista de locuri: `ecoul/distributie.json`, fișier public, fără nume de persoane. Ionuț confirmă fiecare grup o singură dată, răspunzând în conversația raportului.
+- Vinerea: concluzia săptămânii și o singură recomandare. Pe 31 ianuarie: bilanț, cu ținta de 3 distribuiri la 1.000 de vizualizări; sub țintă, îl oprim sau îi schimbăm rolul.
 
 Stările și câmpurile sunt explicate în `README.md`. Fișierele stau în `media/`, sub 50 MB fiecare. Publicarea se face prin Composio (Facebook): `FACEBOOK_PUBLISH_PAGE_REEL` cu `is_ai_generated: true`.
 
@@ -44,6 +73,8 @@ De verificat la probe: etichetele nu se suprapun cu placa de titlu, cu cronometr
 
 Muzica e originală: `muzica_11s.py`, `muzica_14s.py` (numpy, scipy).
 
+Coperta: se adaugă episodul și data în `RAND` din `cod/reel/coperti.mjs`, apoi `node coperti.mjs <episod>`. După aprobare, imaginea se copiază în `media/coperti/` și calea se trece în `coada.json`, la `coperta`.
+
 ## Restul codului
 - `cod/reel/cover.mjs`, `logo.mjs`: coperta și logo-ul. Variantele finale sunt în `identitate/`.
 - `cod/imagini/`: imaginile realiste „S-a întâmplat azi” (scene Blender `sc.py`, `sc2.py`, `gal.py`; compunere `card*.html`, `c*.mjs`).
@@ -51,9 +82,13 @@ Muzica e originală: `muzica_11s.py`, `muzica_14s.py` (numpy, scipy).
 
 ## Stadiu la 1 ianuarie 2027
 - Publicate: episoadele 1–5 și imaginile „S-a întâmplat azi” din 30 decembrie și 1 ianuarie; ep. 6, Henri Coandă, e primul publicat de agent (31 decembrie).
+- Publicat în plus pe 1 ianuarie, la 11:54, cu aprobarea lui Ionuț (excepție de la o postare pe zi): Ana Aslan, 11 s, https://www.facebook.com/reel/1144202821770490/. Intră în testul de ritm, dar a apărut la prânz, într-o zi liberă.
+- Instagram: cont nou **@firul.istoriei2027** (Creator), conectat la Composio pe 1 ianuarie. Tot acolo e conectat și contul personal al lui Ionuț: la orice apel Instagram se alege explicit contul nou. Primul reel: Ana Aslan, https://www.instagram.com/reel/DhqLVVyA7JM/, cu eticheta AI confirmată de Instagram. Publicarea pe Instagram cere aprobare separată („Aprobat Instagram”), trecută în `coada.json` la `instagram.stare`. Ionuț a aprobat pe 1 ianuarie cele 8 reel-uri din 2–9 ianuarie, iar taskul zilnic le publică și acolo; rezervele nu. Cifrele de pe Instagram se țin separat de testul de ritm.
 - Aprobate: 2–4 ianuarie în ritmul de 11 s (Radu de la Afumați, Tolkien, Petru Poni); 5–9 ianuarie în ritmul de 14 s (Culianu, Heliade Rădulescu, Haskil, Maniu, Manoliu). Rezerve: Nadia Comăneci, Brâncuși (14 s).
-- Test în curs: 11 s față de 14 s. Ionuț a hotărât să rămână așa, ca să vedem impactul. Comparația se face după 4 ianuarie și din nou după 9 ianuarie.
-- De pregătit: săptămâna de după 9 ianuarie. Idei verificate doar în Wikipedia: 10 ian. Grigore Moisil (n. 1906), 11 ian. Carol Popp de Szathmári (n. 1812), 15 ian. Mihai Eminescu (n. 1850), 18 ian. Ioan Slavici (n. 1848), 24 ian. Badea Cârțan (n. 1849) sau Unirea, 31 ian. Mircea cel Bătrân (m. 1418).
+- Radu de la Afumați (2 ianuarie) are varianta 2, aprobată pe 1 ianuarie: cârlig „Ucis de boierii lui”, descriere nouă, comentariu „Voi de unde îl știați: de la școală sau din familie?” (l-a înlocuit pe „Scrie DA sau NU”, ca să nu pară cerșit de reacții, penalizat de Meta). La comparație: diferă și textul, nu doar ritmul.
+- Test în curs: 11 s față de 14 s. Ionuț a hotărât să rămână așa, ca să vedem impactul. Comparația se face după 4 ianuarie și din nou după 9 ianuarie. Distribuirea pe profilul personal de Facebook a fost mutată pe 10 ianuarie, ca testul să rămână curat.
+- Ana Aslan a ajuns la 7.902 vizualizări în circa 10 ore (timp mediu 6,3 s din 11; 19 reacții; 6 urmăritori noi; niciun comentariu de la public, nicio distribuire).
+- În lucru: lotul 10–16 ianuarie. Idei pentru mai târziu, verificate doar în Wikipedia: 18 ian. Ioan Slavici (n. 1848), 24 ian. Badea Cârțan (n. 1849) sau Unirea, 31 ian. Mircea cel Bătrân (m. 1418).
 
 ## Cifre de pornire (31 decembrie 2026, seara)
 | Reel | Durată | Vizualizări | Timp mediu | Ajung la final |

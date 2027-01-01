@@ -19,6 +19,9 @@ Proiectul e gândit să fie public: fără parole, chei sau date personale.
 - `zi`: postarea e legată de o zi anume și se publică doar în acea zi. Dacă ziua a trecut, nu se mai publică.
 - `rezerva: true`: se publică numai în zilele fără o postare aprobată cu `zi` egală cu data de azi.
 
+## Primul comentariu
+- `comentariu`: text aprobat de Ionuț, pus de agent ca prim comentariu, pe ambele rețele. Dacă lipsește, nu se comentează. Fixarea o face Ionuț.
+
 ## Instagram
 - Câmpul `instagram.stare` al unei postări urmează aceleași stări și cere aprobare separată de la Ionuț. Dacă lipsește, postarea apare doar pe Facebook.
 - Se publică numai pe contul din `instagram.cont`.

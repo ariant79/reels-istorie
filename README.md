@@ -18,3 +18,6 @@ Proiectul e gândit să fie public: fără parole, chei sau date personale.
 ## Seria zilnică și rezervele
 - `zi`: postarea e legată de o zi anume și se publică doar în acea zi. Dacă ziua a trecut, nu se mai publică.
 - `rezerva: true`: se publică numai în zilele fără o postare aprobată cu `zi` egală cu data de azi.
+
+## Ghid
+Modul de lucru, regulile și codul sunt descrise în `GHID.md`.

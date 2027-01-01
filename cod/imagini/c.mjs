@@ -1,0 +1,2 @@
+import {chromium} from 'playwright-core';
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2});await p.goto(new URL('card.html',import.meta.url).href);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:'s-a-intamplat-azi-1-ianuarie-realist.png'});await b.close();

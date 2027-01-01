@@ -1,0 +1,7 @@
+import {chromium} from 'playwright-core';import fs from 'fs';import {spawn} from 'child_process';
+export const open=async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>console.log(m.text()));await p.goto('file:///home/claude/reel/index4.html');const T=await p.evaluate(()=>window.ready);return{b,p,T}};
+const m=process.argv[2];
+if(m=='s'){const{b,p,T}=await open();console.log('T',T);for(const t of process.argv.slice(3)){const s=Date.now();fs.writeFileSync(`e4_${t}.jpg`,Buffer.from(await p.evaluate(n=>frame(n),Math.round(t*30)),'base64'));console.log(t,Date.now()-s,'ms')}await b.close()}
+if(m=='r'){const[,,,a,z,o]=process.argv;const{b,p}=await open();const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-crf','17','-preset','veryfast','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','tmp_'+o]);ff.stderr.on('data',d=>console.log(''+d));
+for(let n=+a;n<+z;n++){const d=Buffer.from(await p.evaluate(n=>frame(n),n),'base64');if(!ff.stdin.write(d))await new Promise(r=>ff.stdin.once('drain',r))}
+ff.stdin.end();const c=await new Promise(r=>ff.on('close',r));if(c==0)fs.renameSync('tmp_'+o,o);await b.close();console.log(o,c)}

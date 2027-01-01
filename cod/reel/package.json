@@ -1,0 +1,6 @@
+{
+  "name": "firul-istoriei-reel",
+  "private": true,
+  "type": "module",
+  "dependencies": { "playwright-core": "^1.66.1", "d3-geo": "^3.1.2", "d3-geo-projection": "^4.0.1" }
+}

@@ -30,5 +30,10 @@ Proiectul e gândit să fie public: fără parole, chei sau date personale.
 - Câmpul `instagram.stare` al unei postări urmează aceleași stări și cere aprobare separată de la Ionuț. Dacă lipsește, postarea apare doar pe Facebook.
 - Se publică numai pe contul din `instagram.cont`.
 
+## Ecoul
+- `ecoul/distributie.json`: grupuri și instituții propuse pentru distribuire (`tip`, `nume`, `link`, `oras`, `stare`) și istoricul distribuirilor făcute de Ionuț (`data`, `loc`, `post_id`). Fișierul e public: fără nume de persoane.
+- `ecoul/cifre.json`: cifrele reel-urilor la 48 de ore.
+- Agentul Ecoul scrie numai în aceste două fișiere și nu publică nimic.
+
 ## Ghid
 Modul de lucru, regulile și codul sunt descrise în `GHID.md`.

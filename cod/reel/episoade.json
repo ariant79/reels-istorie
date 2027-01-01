@@ -1,610 +1,866 @@
 {
-"nadia": {
- "titlu": "NĂSCUTĂ AICI. LEGENDĂ ACOLO.",
- "ghicit": "Ai ghicit-o?",
- "n": "Nadia Comăneci",
- "h": "nota 10",
- "art": "tabela",
- "glob": 1,
- "gc": [
-  -24,
-  44
- ],
- "R": 505,
- "st": [
-  {
-   "p": "onesti",
-   "ll": [
-    26.75,
-    46.26
-   ],
-   "l": "NAȘTERE",
-   "y": "1961",
-   "c": "blue"
-  },
-  {
-   "p": "onesti",
-   "ll": [
-    -73.57,
-    45.5
-   ],
-   "l": "LA 14 ANI",
-   "y": "1976",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Onești",
-   "12 noiembrie 1961",
-   "blue"
+ "nadia": {
+  "titlu": "NĂSCUTĂ AICI. LEGENDĂ ACOLO.",
+  "ghicit": "Ai ghicit-o?",
+  "n": "Nadia Comăneci",
+  "h": "nota 10",
+  "art": "tabela",
+  "glob": 1,
+  "gc": [
+   -24,
+   44
   ],
-  [
-   "NOTA 10",
-   "Montréal",
-   "18 iulie 1976",
-   "red"
-  ]
- ],
- "f": [
-  "Prima gimnastă cu nota 10 la Olimpiadă.",
-  "Tabela, nepregătită, a afișat „1.00”."
- ],
- "nume": [
-  [
-   "CANADA",
+  "R": 505,
+  "st": [
+   {
+    "p": "onesti",
+    "ll": [
+     26.75,
+     46.26
+    ],
+    "l": "NAȘTERE",
+    "y": "1961",
+    "c": "blue"
+   },
+   {
+    "p": "onesti",
+    "ll": [
+     -73.57,
+     45.5
+    ],
+    "l": "LA 14 ANI",
+    "y": "1976",
+    "c": "red"
+   }
+  ],
+  "randuri": [
    [
-    -95,
-    58
+    "NAȘTERE",
+    "Onești",
+    "12 noiembrie 1961",
+    "blue"
+   ],
+   [
+    "NOTA 10",
+    "Montréal",
+    "18 iulie 1976",
+    "red"
    ]
   ],
-  [
-   "S.U.A.",
-   [
-    -93,
-    40
-   ]
+  "f": [
+   "Prima gimnastă cu nota 10 la Olimpiadă.",
+   "Tabela, nepregătită, a afișat „1.00”."
   ],
-  [
-   "OC. ATLANTIC",
+  "nume": [
    [
-    -38,
-    36
+    "CANADA",
+    [
+     -95,
+     58
+    ]
    ],
-   1
-  ],
-  [
-   "BRAZILIA",
    [
-    -52,
-    -8
-   ]
-  ],
-  [
-   "ALGERIA",
-   [
-    3,
-    27
-   ]
-  ]
- ]
-},
-"brancusi": {
- "titlu": "A PORNIT PE JOS SPRE PARIS",
- "ghicit": "L-ai ghicit?",
- "n": "Constantin Brâncuși",
- "h": "sculptor",
- "art": "bocanc",
- "w": 2600,
- "oy": 40,
- "arc": 0.05,
- "st": [
-  {
-   "p": "hobita",
-   "l": "NAȘTERE",
-   "y": "1876",
-   "c": "blue",
-   "s": 1
-  },
-  {
-   "p": "viena",
-   "c": "moss"
-  },
-  {
-   "p": "munchen",
-   "l": "PE DRUM",
-   "y": "1904",
-   "c": "moss",
-   "s": 1
-  },
-  {
-   "p": "paris",
-   "l": "MOARTE",
-   "y": "1957",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Hobița, Gorj",
-   "19 februarie 1876",
-   "blue"
-  ],
-  [
-   "MOARTE",
-   "Paris, Franța",
-   "16 martie 1957",
-   "red"
-  ]
- ],
- "f": [
-  "O parte din drum a făcut-o cu trenul,",
-  "după ce s-a îmbolnăvit de pneumonie."
- ]
-},
-"radu": {
- "titlu": "2 IANUARIE 1529 · UCIS DE BOIERII LUI",
- "ghicit": "L-ai ghicit?",
- "n": "Radu de la Afumați",
- "h": "domnitor",
- "art": "spada",
- "w": 430,
- "oy": 22,
- "st": [
-  {
-   "p": "targoviste",
-   "l": "NAȘTERE",
-   "y": "1493",
-   "c": "blue",
-   "w": 300,
-   "s": 1
-  },
-  {
-   "p": "valcea",
-   "l": "UCIS AZI",
-   "y": "1529",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Târgoviște",
-   "în jurul anului 1493",
-   "blue"
-  ],
-  [
-   "MOARTE",
-   "Râmnicu Vâlcea",
-   "2 ianuarie 1529",
-   "red"
-  ]
- ],
- "f": [
-  "20 de bătălii pe piatra de mormânt.",
-  "L-au ucis boierii lui, în biserică."
- ]
-},
-"tolkien": {
- "titlu": "3 IANUARIE · NĂSCUT ACUM 135 DE ANI",
- "ghicit": "L-ai ghicit?",
- "n": "J.R.R. Tolkien",
- "h": "scriitor",
- "art": "carte",
- "glob": 2,
- "gc": [
-  10,
-  25
- ],
- "R": 505,
- "st": [
-  {
-   "p": "paris",
-   "ll": [
-    26.22,
-    -29.12
+    "S.U.A.",
+    [
+     -93,
+     40
+    ]
    ],
-   "l": "NAȘTERE",
-   "y": "1892",
-   "c": "blue"
-  },
-  {
-   "p": "paris",
-   "ll": [
-    -1.88,
-    50.72
+   [
+    "OC. ATLANTIC",
+    [
+     -38,
+     36
+    ],
+    1
    ],
-   "l": "MOARTE",
-   "y": "1973",
-   "c": "red",
-   "dx": 0
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Bloemfontein, Africa de Sud",
-   "3 ianuarie 1892",
-   "blue"
-  ],
-  [
-   "MOARTE",
-   "Bournemouth, Anglia",
-   "2 septembrie 1973",
-   "red"
-  ]
- ],
- "f": [
-  "Autorul romanelor „Hobbitul” și",
-  "„Stăpânul Inelelor”."
- ],
- "nume": [
-  [
-   "OC. ATLANTIC",
    [
-    -22,
-    8
+    "BRAZILIA",
+    [
+     -52,
+     -8
+    ]
    ],
-   1
-  ],
-  [
-   "ALGERIA",
    [
-    3,
-    27
-   ]
-  ],
-  [
-   "R.D. CONGO",
-   [
-    23,
-    -3
-   ]
-  ],
-  [
-   "BRAZILIA",
-   [
-    -46,
-    -9
+    "ALGERIA",
+    [
+     3,
+     27
+    ]
    ]
   ]
- ]
-},
-"poni": {
- "titlu": "4 IANUARIE · NĂSCUT ACUM 186 DE ANI",
- "ghicit": "L-ai ghicit?",
- "n": "Petru Poni",
- "h": "chimist",
- "art": "retorta",
- "w": 260,
- "oy": 14,
- "st": [
-  {
-   "p": "sacaresti",
-   "l": "NAȘTERE",
-   "y": "1841",
-   "c": "blue",
-   "w": 230
-  },
-  {
-   "p": "iasi",
-   "l": "MOARTE",
-   "y": "1925",
-   "c": "red",
-   "s": 1
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Săcărești, jud. Iași",
-   "4 ianuarie 1841",
-   "blue"
+ },
+ "brancusi": {
+  "titlu": "A PORNIT PE JOS SPRE PARIS",
+  "ghicit": "L-ai ghicit?",
+  "n": "Constantin Brâncuși",
+  "h": "sculptor",
+  "art": "bocanc",
+  "w": 2600,
+  "oy": 40,
+  "arc": 0.05,
+  "st": [
+   {
+    "p": "hobita",
+    "l": "NAȘTERE",
+    "y": "1876",
+    "c": "blue",
+    "s": 1
+   },
+   {
+    "p": "viena",
+    "c": "moss"
+   },
+   {
+    "p": "munchen",
+    "l": "PE DRUM",
+    "y": "1904",
+    "c": "moss",
+    "s": 1
+   },
+   {
+    "p": "paris",
+    "l": "MOARTE",
+    "y": "1957",
+    "c": "red"
+   }
   ],
-  [
-   "MOARTE",
-   "Iași",
-   "2 aprilie 1925",
-   "red"
-  ]
- ],
- "f": [
-  "Pionier al chimiei românești și",
-  "președinte al Academiei Române."
- ]
-},
-"culianu": {
- "titlu": "5 IANUARIE · NĂSCUT ACUM 77 DE ANI",
- "ghicit": "L-ai ghicit?",
- "n": "Ioan Petru Culianu",
- "h": "istoric al religiilor",
- "art": "astre",
- "glob": 1,
- "gc": [
-  -30,
-  44
- ],
- "R": 505,
- "st": [
-  {
-   "p": "iasi",
-   "ll": [
-    27.59,
-    47.16
-   ],
-   "l": "NAȘTERE",
-   "y": "1950",
-   "c": "blue"
-  },
-  {
-   "p": "iasi",
-   "ll": [
-    -87.63,
-    41.88
-   ],
-   "l": "MOARTE",
-   "y": "1991",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Iași",
-   "5 ianuarie 1950",
-   "blue"
-  ],
-  [
-   "MOARTE",
-   "Chicago, S.U.A.",
-   "21 mai 1991",
-   "red"
-  ]
- ],
- "f": [
-  "Autorul cărții „Eros și magie în",
-  "Renaștere”. Discipol al lui Eliade."
- ],
- "nume": [
-  [
-   "CANADA",
+  "randuri": [
    [
-    -95,
-    58
+    "NAȘTERE",
+    "Hobița, Gorj",
+    "19 februarie 1876",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Paris, Franța",
+    "16 martie 1957",
+    "red"
    ]
   ],
-  [
-   "OC. ATLANTIC",
-   [
-    -38,
-    34
-   ],
-   1
+  "f": [
+   "O parte din drum a făcut-o cu trenul,",
+   "după ce s-a îmbolnăvit de pneumonie."
+  ]
+ },
+ "radu": {
+  "titlu": "2 IANUARIE 1529 · UCIS DE BOIERII LUI",
+  "ghicit": "L-ai ghicit?",
+  "n": "Radu de la Afumați",
+  "h": "domnitor",
+  "art": "spada",
+  "w": 430,
+  "oy": 22,
+  "st": [
+   {
+    "p": "targoviste",
+    "l": "NAȘTERE",
+    "y": "1493",
+    "c": "blue",
+    "w": 300,
+    "s": 1
+   },
+   {
+    "p": "valcea",
+    "l": "UCIS AZI",
+    "y": "1529",
+    "c": "red"
+   }
   ],
-  [
-   "ALGERIA",
+  "randuri": [
    [
-    3,
-    27
+    "NAȘTERE",
+    "Târgoviște",
+    "în jurul anului 1493",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Râmnicu Vâlcea",
+    "2 ianuarie 1529",
+    "red"
+   ]
+  ],
+  "f": [
+   "20 de bătălii pe piatra de mormânt.",
+   "L-au ucis boierii lui, în biserică."
+  ]
+ },
+ "tolkien": {
+  "titlu": "3 IANUARIE · NĂSCUT ACUM 135 DE ANI",
+  "ghicit": "L-ai ghicit?",
+  "n": "J.R.R. Tolkien",
+  "h": "scriitor",
+  "art": "carte",
+  "glob": 2,
+  "gc": [
+   10,
+   25
+  ],
+  "R": 505,
+  "st": [
+   {
+    "p": "paris",
+    "ll": [
+     26.22,
+     -29.12
+    ],
+    "l": "NAȘTERE",
+    "y": "1892",
+    "c": "blue"
+   },
+   {
+    "p": "paris",
+    "ll": [
+     -1.88,
+     50.72
+    ],
+    "l": "MOARTE",
+    "y": "1973",
+    "c": "red",
+    "dx": 0
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Bloemfontein, Africa de Sud",
+    "3 ianuarie 1892",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Bournemouth, Anglia",
+    "2 septembrie 1973",
+    "red"
+   ]
+  ],
+  "f": [
+   "Autorul romanelor „Hobbitul” și",
+   "„Stăpânul Inelelor”."
+  ],
+  "nume": [
+   [
+    "OC. ATLANTIC",
+    [
+     -22,
+     8
+    ],
+    1
+   ],
+   [
+    "ALGERIA",
+    [
+     3,
+     27
+    ]
+   ],
+   [
+    "R.D. CONGO",
+    [
+     23,
+     -3
+    ]
+   ],
+   [
+    "BRAZILIA",
+    [
+     -46,
+     -9
+    ]
    ]
   ]
- ]
-},
-"heliade": {
- "titlu": "6 IANUARIE · NĂSCUT ACUM 225 DE ANI",
- "ghicit": "L-ai ghicit?",
- "n": "Ion Heliade Rădulescu",
- "h": "scriitor",
- "art": "litere",
- "w": 400,
- "oy": 20,
- "st": [
-  {
-   "p": "targoviste",
-   "l": "NAȘTERE",
-   "y": "1802",
-   "c": "blue",
-   "w": 300
-  },
-  {
-   "p": "bucuresti",
-   "l": "MOARTE",
-   "y": "1872",
-   "c": "red",
-   "s": 1
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Târgoviște",
-   "6 ianuarie 1802",
-   "blue"
+ },
+ "poni": {
+  "titlu": "4 IANUARIE · NĂSCUT ACUM 186 DE ANI",
+  "ghicit": "L-ai ghicit?",
+  "n": "Petru Poni",
+  "h": "chimist",
+  "art": "retorta",
+  "w": 260,
+  "oy": 14,
+  "st": [
+   {
+    "p": "sacaresti",
+    "l": "NAȘTERE",
+    "y": "1841",
+    "c": "blue",
+    "w": 230
+   },
+   {
+    "p": "iasi",
+    "l": "MOARTE",
+    "y": "1925",
+    "c": "red",
+    "s": 1
+   }
   ],
-  [
-   "MOARTE",
-   "București",
-   "27 aprilie 1872",
-   "red"
-  ]
- ],
- "f": [
-  "A scos „Curierul românesc” în 1829.",
-  "Primul președinte al Academiei."
- ]
-},
-"haskil": {
- "titlu": "7 IANUARIE · NĂSCUTĂ ACUM 132 DE ANI",
- "ghicit": "Ai ghicit-o?",
- "n": "Clara Haskil",
- "h": "pianistă",
- "art": "pian",
- "w": 2700,
- "oy": 60,
- "st": [
-  {
-   "p": "bucuresti",
-   "l": "NAȘTERE",
-   "y": "1895",
-   "c": "blue",
-   "s": 1
-  },
-  {
-   "p": "bruxelles",
-   "l": "MOARTE",
-   "y": "1960",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "București",
-   "7 ianuarie 1895",
-   "blue"
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Săcărești, jud. Iași",
+    "4 ianuarie 1841",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Iași",
+    "2 aprilie 1925",
+    "red"
+   ]
   ],
-  [
-   "MOARTE",
-   "Bruxelles, Belgia",
-   "7 decembrie 1960",
-   "red"
+  "f": [
+   "Pionier al chimiei românești și",
+   "președinte al Academiei Române."
   ]
- ],
- "f": [
-  "Celebră pentru Mozart. Un premiu",
-  "de pian din Elveția îi poartă numele."
- ]
-},
-"maniu": {
- "titlu": "8 IANUARIE · NĂSCUT ACUM 154 DE ANI",
- "ghicit": "L-ai ghicit?",
- "n": "Iuliu Maniu",
- "h": "prim-ministru",
- "art": "gratii",
- "w": 430,
- "oy": 30,
- "st": [
-  {
-   "p": "simleu",
-   "l": "NAȘTERE",
-   "y": "1873",
-   "c": "blue",
-   "w": 330,
-   "s": 1
-  },
-  {
-   "p": "sighet",
-   "l": "MOARTE",
-   "y": "1953",
-   "c": "red"
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Bădăcin, jud. Sălaj",
-   "8 ianuarie 1873",
-   "blue"
+ },
+ "culianu": {
+  "titlu": "5 IANUARIE · NĂSCUT ACUM 77 DE ANI",
+  "ghicit": "L-ai ghicit?",
+  "n": "Ioan Petru Culianu",
+  "h": "istoric al religiilor",
+  "art": "astre",
+  "glob": 1,
+  "gc": [
+   -30,
+   44
   ],
-  [
-   "MOARTE",
-   "Sighet",
-   "5 februarie 1953",
-   "red"
-  ]
- ],
- "f": [
-  "De mai multe ori prim-ministru.",
-  "A murit în închisoarea din Sighet."
- ]
-},
-"manoliu": {
- "titlu": "9 IANUARIE · DISPĂRUTĂ ACUM 29 DE ANI",
- "ghicit": "Ai ghicit-o?",
- "n": "Lia Manoliu",
- "h": "aruncarea discului",
- "art": "disc",
- "w": 900,
- "oy": 40,
- "st": [
-  {
-   "p": "chisinau",
-   "l": "NAȘTERE",
-   "y": "1932",
-   "c": "blue"
-  },
-  {
-   "p": "bucuresti",
-   "l": "MOARTE",
-   "y": "1998",
-   "c": "red",
-   "s": 1
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Chișinău",
-   "25 aprilie 1932",
-   "blue"
+  "R": 505,
+  "st": [
+   {
+    "p": "iasi",
+    "ll": [
+     27.59,
+     47.16
+    ],
+    "l": "NAȘTERE",
+    "y": "1950",
+    "c": "blue"
+   },
+   {
+    "p": "iasi",
+    "ll": [
+     -87.63,
+     41.88
+    ],
+    "l": "MOARTE",
+    "y": "1991",
+    "c": "red"
+   }
   ],
-  [
-   "MOARTE",
-   "București",
-   "9 ianuarie 1998",
-   "red"
-  ]
- ],
- "f": [
-  "Campioană olimpică în Mexic, în 1968.",
-  "Prezentă la 6 Olimpiade la rând."
- ]
-},
-"aslan": {
- "titlu": "1 IANUARIE · NĂSCUTĂ ACUM 130 DE ANI",
- "ghicit": "Ai ghicit-o?",
- "n": "Ana Aslan",
- "h": "Gerovital",
- "art": "clepsidra",
- "w": 430,
- "oy": -10,
- "st": [
-  {
-   "p": "braila",
-   "l": "NAȘTERE",
-   "y": "1897",
-   "c": "blue",
-   "w": 330
-  },
-  {
-   "p": "bucuresti",
-   "l": "MOARTE",
-   "y": "1988",
-   "c": "red",
-   "s": 1
-  }
- ],
- "randuri": [
-  [
-   "NAȘTERE",
-   "Brăila",
-   "1 ianuarie 1897",
-   "blue"
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Iași",
+    "5 ianuarie 1950",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Chicago, S.U.A.",
+    "21 mai 1991",
+    "red"
+   ]
   ],
-  [
-   "MOARTE",
-   "București",
-   "20 mai 1988",
-   "red"
+  "f": [
+   "Autorul cărții „Eros și magie în",
+   "Renaștere”. Discipol al lui Eliade."
+  ],
+  "nume": [
+   [
+    "CANADA",
+    [
+     -95,
+     58
+    ]
+   ],
+   [
+    "OC. ATLANTIC",
+    [
+     -38,
+     34
+    ],
+    1
+   ],
+   [
+    "ALGERIA",
+    [
+     3,
+     27
+    ]
+   ]
   ]
- ],
- "f": [
-  "A creat Gerovitalul și a condus primul",
-  "institut de geriatrie din lume."
- ],
- "ox": -35,
- "arc": -0.12
-}
+ },
+ "heliade": {
+  "titlu": "6 IANUARIE · NĂSCUT ACUM 225 DE ANI",
+  "ghicit": "L-ai ghicit?",
+  "n": "Ion Heliade Rădulescu",
+  "h": "scriitor",
+  "art": "litere",
+  "w": 400,
+  "oy": 20,
+  "st": [
+   {
+    "p": "targoviste",
+    "l": "NAȘTERE",
+    "y": "1802",
+    "c": "blue",
+    "w": 300
+   },
+   {
+    "p": "bucuresti",
+    "l": "MOARTE",
+    "y": "1872",
+    "c": "red",
+    "s": 1
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Târgoviște",
+    "6 ianuarie 1802",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "București",
+    "27 aprilie 1872",
+    "red"
+   ]
+  ],
+  "f": [
+   "A scos „Curierul românesc” în 1829.",
+   "Primul președinte al Academiei."
+  ]
+ },
+ "haskil": {
+  "titlu": "7 IANUARIE · NĂSCUTĂ ACUM 132 DE ANI",
+  "ghicit": "Ai ghicit-o?",
+  "n": "Clara Haskil",
+  "h": "pianistă",
+  "art": "pian",
+  "w": 2700,
+  "oy": 60,
+  "st": [
+   {
+    "p": "bucuresti",
+    "l": "NAȘTERE",
+    "y": "1895",
+    "c": "blue",
+    "s": 1
+   },
+   {
+    "p": "bruxelles",
+    "l": "MOARTE",
+    "y": "1960",
+    "c": "red"
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "București",
+    "7 ianuarie 1895",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Bruxelles, Belgia",
+    "7 decembrie 1960",
+    "red"
+   ]
+  ],
+  "f": [
+   "Celebră pentru Mozart. Un premiu",
+   "de pian din Elveția îi poartă numele."
+  ]
+ },
+ "maniu": {
+  "titlu": "8 IANUARIE · NĂSCUT ACUM 154 DE ANI",
+  "ghicit": "L-ai ghicit?",
+  "n": "Iuliu Maniu",
+  "h": "prim-ministru",
+  "art": "gratii",
+  "w": 430,
+  "oy": 30,
+  "st": [
+   {
+    "p": "simleu",
+    "l": "NAȘTERE",
+    "y": "1873",
+    "c": "blue",
+    "w": 330,
+    "s": 1
+   },
+   {
+    "p": "sighet",
+    "l": "MOARTE",
+    "y": "1953",
+    "c": "red"
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Bădăcin, jud. Sălaj",
+    "8 ianuarie 1873",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Sighet",
+    "5 februarie 1953",
+    "red"
+   ]
+  ],
+  "f": [
+   "De mai multe ori prim-ministru.",
+   "A murit în închisoarea din Sighet."
+  ]
+ },
+ "manoliu": {
+  "titlu": "9 IANUARIE · DISPĂRUTĂ ACUM 29 DE ANI",
+  "ghicit": "Ai ghicit-o?",
+  "n": "Lia Manoliu",
+  "h": "aruncarea discului",
+  "art": "disc",
+  "w": 900,
+  "oy": 40,
+  "st": [
+   {
+    "p": "chisinau",
+    "l": "NAȘTERE",
+    "y": "1932",
+    "c": "blue"
+   },
+   {
+    "p": "bucuresti",
+    "l": "MOARTE",
+    "y": "1998",
+    "c": "red",
+    "s": 1
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Chișinău",
+    "25 aprilie 1932",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "București",
+    "9 ianuarie 1998",
+    "red"
+   ]
+  ],
+  "f": [
+   "Campioană olimpică în Mexic, în 1968.",
+   "Prezentă la 6 Olimpiade la rând."
+  ]
+ },
+ "aslan": {
+  "titlu": "1 IANUARIE · NĂSCUTĂ ACUM 130 DE ANI",
+  "ghicit": "Ai ghicit-o?",
+  "n": "Ana Aslan",
+  "h": "Gerovital",
+  "art": "clepsidra",
+  "w": 430,
+  "oy": -10,
+  "st": [
+   {
+    "p": "braila",
+    "l": "NAȘTERE",
+    "y": "1897",
+    "c": "blue",
+    "w": 330
+   },
+   {
+    "p": "bucuresti",
+    "l": "MOARTE",
+    "y": "1988",
+    "c": "red",
+    "s": 1
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Brăila",
+    "1 ianuarie 1897",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "București",
+    "20 mai 1988",
+    "red"
+   ]
+  ],
+  "f": [
+   "A creat Gerovitalul și a condus primul",
+   "institut de geriatrie din lume."
+  ],
+  "ox": -35,
+  "arc": -0.12
+ },
+ "moisil": {
+  "titlu": "CINE E?",
+  "carlig": [
+   "Un matematician a adus",
+   "România la calculator."
+  ],
+  "ghicit": "L-ai ghicit?",
+  "n": "Grigore Moisil",
+  "h": "matematician",
+  "art": "calculator",
+  "st": [
+   {
+    "p": "tulcea",
+    "l": "NAȘTERE",
+    "y": "1906",
+    "c": "blue",
+    "ll": [
+     28.8,
+     45.18
+    ]
+   },
+   {
+    "p": "tulcea",
+    "l": "MOARTE",
+    "y": "1973",
+    "c": "red",
+    "ll": [
+     -75.7,
+     45.42
+    ]
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Tulcea",
+    "10 ianuarie 1906",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Ottawa, Canada",
+    "21 mai 1973",
+    "red"
+   ]
+  ],
+  "f": [
+   "Părintele informaticii românești,",
+   "premiat postum în S.U.A., în 1996."
+  ],
+  "glob": 1,
+  "gc": [
+   -24,
+   44
+  ],
+  "R": 505,
+  "nume": [
+   [
+    "CANADA",
+    [
+     -95,
+     58
+    ]
+   ],
+   [
+    "OC. ATLANTIC",
+    [
+     -38,
+     34
+    ],
+    1
+   ],
+   [
+    "ALGERIA",
+    [
+     3,
+     27
+    ]
+   ]
+  ]
+ },
+ "szathmari": {
+  "titlu": "CINE E?",
+  "carlig": [
+   "A plecat la război",
+   "cu aparatul de fotografiat."
+  ],
+  "ghicit": "L-ai ghicit?",
+  "n": "Carol Popp de Szathmári",
+  "h": "fotograf",
+  "art": "camera",
+  "st": [
+   {
+    "p": "cluj",
+    "l": "NAȘTERE",
+    "y": "1812",
+    "c": "blue",
+    "w": 330
+   },
+   {
+    "p": "bucuresti",
+    "l": "MOARTE",
+    "y": "1887",
+    "c": "red",
+    "s": 1
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Cluj",
+    "11 ianuarie 1812",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "București",
+    "1887",
+    "red"
+   ]
+  ],
+  "f": [
+   "Printre primii fotografi de război",
+   "din lume: Războiul Crimeii."
+  ],
+  "w": 760,
+  "oy": -45
+ },
+ "weissmuller": {
+  "titlu": "CINE E?",
+  "carlig": [
+   "Copil fiind,",
+   "îi imitai strigătul."
+  ],
+  "ghicit": "L-ai ghicit?",
+  "n": "Johnny Weissmuller",
+  "h": "Tarzan",
+  "art": "inot",
+  "st": [
+   {
+    "p": "timisoara",
+    "l": "NAȘTERE",
+    "y": "1904",
+    "c": "blue",
+    "ll": [
+     21.17,
+     45.72
+    ]
+   },
+   {
+    "p": "timisoara",
+    "l": "MOARTE",
+    "y": "1984",
+    "c": "red",
+    "ll": [
+     -99.82,
+     16.86
+    ]
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Freidorf, azi în Timișoara",
+    "2 iunie 1904",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "Acapulco, Mexic",
+    "20 ianuarie 1984",
+    "red"
+   ]
+  ],
+  "f": [
+   "Cinci medalii olimpice de aur la înot,",
+   "apoi cel mai cunoscut Tarzan din filme."
+  ],
+  "glob": 1,
+  "gc": [
+   -38,
+   34
+  ],
+  "R": 505,
+  "nume": [
+   [
+    "CANADA",
+    [
+     -95,
+     58
+    ]
+   ],
+   [
+    "OC. ATLANTIC",
+    [
+     -38,
+     34
+    ],
+    1
+   ],
+   [
+    "ALGERIA",
+    [
+     3,
+     27
+    ]
+   ]
+  ]
+ },
+ "eminescu": {
+  "titlu": "CINE E?",
+  "carlig": [
+   "Azi îi sărbătorim ziua.",
+   "El scria altă dată."
+  ],
+  "ghicit": "L-ai ghicit?",
+  "n": "Mihai Eminescu",
+  "h": "poet",
+  "art": "poet",
+  "st": [
+   {
+    "p": "botosani",
+    "l": "NAȘTERE",
+    "y": "1850",
+    "c": "blue",
+    "w": 330
+   },
+   {
+    "p": "bucuresti",
+    "l": "MOARTE",
+    "y": "1889",
+    "c": "red",
+    "s": 1
+   }
+  ],
+  "randuri": [
+   [
+    "NAȘTERE",
+    "Botoșani",
+    "15 ianuarie 1850, în acte",
+    "blue"
+   ],
+   [
+    "MOARTE",
+    "București",
+    "15 iunie 1889",
+    "red"
+   ]
+  ],
+  "f": [
+   "În registrul Junimii și-a scris singur",
+   "altă dată: 20 decembrie 1849."
+  ],
+  "w": 960,
+  "oy": -50
+ }
 }

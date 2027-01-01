@@ -561,5 +561,50 @@
   "Campioană olimpică în Mexic, în 1968.",
   "Prezentă la 6 Olimpiade la rând."
  ]
+},
+"aslan": {
+ "titlu": "1 IANUARIE · NĂSCUTĂ ACUM 130 DE ANI",
+ "ghicit": "Ai ghicit-o?",
+ "n": "Ana Aslan",
+ "h": "Gerovital",
+ "art": "clepsidra",
+ "w": 430,
+ "oy": -10,
+ "st": [
+  {
+   "p": "braila",
+   "l": "NAȘTERE",
+   "y": "1897",
+   "c": "blue",
+   "w": 330
+  },
+  {
+   "p": "bucuresti",
+   "l": "MOARTE",
+   "y": "1988",
+   "c": "red",
+   "s": 1
+  }
+ ],
+ "randuri": [
+  [
+   "NAȘTERE",
+   "Brăila",
+   "1 ianuarie 1897",
+   "blue"
+  ],
+  [
+   "MOARTE",
+   "București",
+   "20 mai 1988",
+   "red"
+  ]
+ ],
+ "f": [
+  "A creat Gerovitalul și a condus primul",
+  "institut de geriatrie din lume."
+ ],
+ "ox": -35,
+ "arc": -0.12
 }
 }

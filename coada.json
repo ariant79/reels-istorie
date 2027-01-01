@@ -42,7 +42,7 @@
     {
       "id": "zi-0102-radu",
       "tip": "reel",
-      "fisier": "media/reel-09-radu-de-la-afumati.mp4",
+      "fisier": "media/reel-rapid-01-02-radu-de-la-afumati.mp4",
       "ai": true,
       "stare": "aprobat",
       "data_minima": "2027-01-02",
@@ -78,7 +78,7 @@
     {
       "id": "zi-0103-tolkien",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-03-tolkien.mp4",
+      "fisier": "media/reel-rapid-01-03-tolkien.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-03",
@@ -90,7 +90,7 @@
     {
       "id": "zi-0104-poni",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-04-poni.mp4",
+      "fisier": "media/reel-rapid-01-04-poni.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-04",

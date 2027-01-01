@@ -22,6 +22,10 @@ Proiectul e gândit să fie public: fără parole, chei sau date personale.
 ## Primul comentariu
 - `comentariu`: text aprobat de Ionuț, pus de agent ca prim comentariu, pe ambele rețele. Dacă lipsește, nu se comentează. Fixarea o face Ionuț.
 
+## Coperta
+- `coperta`: imaginea standard a seriei (1080x1920), aprobată de Ionuț, din `media/coperti/`. Orice reel nou are una. Se face cu `cod/reel/coperti.mjs`: se schimbă doar data (la rezerve, tema).
+- O copertă neaprobată nu se trece în `coada.json`.
+
 ## Instagram
 - Câmpul `instagram.stare` al unei postări urmează aceleași stări și cere aprobare separată de la Ionuț. Dacă lipsește, postarea apare doar pe Facebook.
 - Se publică numai pe contul din `instagram.cont`.

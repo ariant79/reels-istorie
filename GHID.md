@@ -45,6 +45,30 @@ Reel-uri zilnice de tip „Cine e?” pe hartă cusută, pentru pagina de Facebo
 11. Bilanț pe 1 februarie, pe cele trei reel-uri „Cum era?”: pragul e de 3 distribuiri la 1.000 de vizualizări. Sub prag, se schimbă formatul.
 12. Dacă cel puțin două din trei trec pragul, „Cum era?” apare de două ori pe săptămână, în locul rubricii celei mai slabe.
 
+## Producătorul: regulile (confirmate de Ionuț pe 2 ianuarie)
+**Ritmul**
+1. Lotul 10–16 ianuarie are 7 reel-uri. Din 17 ianuarie, 5 pe săptămână: duminică, marți, miercuri, joi, sâmbătă.
+2. Din 18 ianuarie, lunea și vinerea nu se postează (`zile_fara_postare` în `coada.json`). Excepție: o dată foarte importantă, cu „da” de la Ionuț; atunci ziua se scoate din listă la aprobare.
+3. Pregătește treptat trei rezerve fără dată, aprobate și pentru Instagram.
+
+**Cum lucrează**
+
+4. Joia îi trimite lui Ionuț subiectele pentru lotul de peste o săptămână (`lot/<data duminicii>/SUBIECTE.md`). Ce nu taie până marți se face.
+5. Temele delicate (comunism, religie, minorități, monarhie, războaie) se fac numai cu „da” explicit pe subiect. Tăcerea nu e „da”. „Coada la lapte” (30 ianuarie) și „Cheia de gât” au deja acordul.
+6. Joia verifică critic ce a făcut marți: fapte, text, desen, sunet. Ce nu iese bine se lasă deoparte și i se spune lui Ionuț. Mai bine o zi goală decât un reel slab.
+7. Nu repetă tipul de cârlig două zile la rând. Filmele au cel mult 10 MB.
+
+**Cât e de liber**
+
+8. Alege singur subiectul, cârligul, scenele, textele și durata la „Cine e?” (11 sau 14 secunde). Rubricile, celelalte durate, stilul, culorile și tonul se schimbă numai cu „da” de la Ionuț.
+9. Citește cifrele în fiecare marți. Schimbă un singur lucru o dată, după cel puțin 5 reel-uri din aceeași rubrică; până atunci notează doar tendința. Bilanțul din 1 februarie are regula lui.
+10. Din februarie, duminica e reel-ul de încercare, cu o formă nouă, marcat în lot cu `"incercare": true`.
+
+**Siguranța**
+
+11. Producția se oprește și se vorbește cu Ionuț dacă el respinge cel puțin două reel-uri din cinci, două loturi la rând, sau dacă apare o greșeală de istorie într-un reel publicat. La greșeală se propune imediat o corectură.
+12. Testul cu Moisil trece dacă faptele sunt corecte, textul se citește ușor și ajunge o rundă de corecturi.
+
 ## Loturile de aprobat (din 2 ianuarie)
 Agentul „Producătorul” lucrează marțea și joia și pregătește lotul de duminică până sâmbătă. Lotul stă pe ramura `de-aprobat`, în `lot/<data duminicii>/`: filmele, copertele și `lot.json` (aceleași câmpuri ca în `coada.json`, cu starea `de_aprobat`, plus `surse` și `de_verificat`). Mementourile de vineri și sâmbătă i le arată lui Ionuț. Numai după „Aprobat” de la el fișierele se copiază pe `main`, în `media/` și `media/coperti/`, iar postările intră în `coada.json`.
 

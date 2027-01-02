@@ -247,6 +247,104 @@
         "link": null
       },
       "coperta": "media/coperti/coperta-manoliu.jpg"
+    },
+    {
+      "id": "zi-0110-moisil",
+      "tip": "reel",
+      "rubrica": "Cine e?",
+      "fisier": "media/reel-zi-01-10-moisil.mp4",
+      "ai": true,
+      "stare": "aprobat",
+      "zi": "2027-01-10",
+      "data_minima": "2027-01-10",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "10 ianuarie 1906: la Tulcea se naște matematicianul care a adus România la calculator. Cine e?\n\nPrimul calculator românesc l-a construit Victor Toma, în 1957. Personajul nostru i-a îndemnat pe studenții de la matematică să învețe programare, iar în 1962 a fondat Centrul de Calcul al Universității din București, primul din țară.\n\nSurse: MacTutor (Universitatea St Andrews); IEEE Computer Society; Academia Română.\n\nRealizat cu AI\n\n#saintamplatazi #firulistoriei #istorie #romania",
+      "comentariu": "Care a fost primul calculator la care ați lucrat?",
+      "instagram": {
+        "stare": "aprobat",
+        "publicat_la": null,
+        "link": null
+      },
+      "coperta": "media/coperti/coperta-moisil.jpg",
+      "surse": [
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Moisil.html",
+        "https://www.computer.org/profiles/grigore-moisil",
+        "https://acad.ro/ProiectEditorial2021/pdf/s14/S14-IT-Istoric.pdf",
+        "https://adevarul.ro/stiri-locale/tulcea/aniversare-109-ani-de-la-nasterea-tulceanului-1591640.html"
+      ]
+    },
+    {
+      "id": "zi-0112-fier",
+      "tip": "reel",
+      "rubrica": "Ce e asta?",
+      "fisier": "media/reel-zi-01-12-fierul.mp4",
+      "ai": true,
+      "stare": "aprobat",
+      "zi": "2027-01-12",
+      "data_minima": "2027-01-12",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "Are coș, dar nu e casă. Are jar, dar nu e sobă. Ce e?\n\nÎl umpleai cu jar, îl legănai ca să se încingă, iar coșul ducea fumul departe de cămașă. În Ardeal îi ziceau „ticlăzeu” sau „bighilău”.\n\nSurse: Muzeul Etnografic Reghin; Muzeul Național al Țăranului Român; Ditsong, Muzeul Național de Istorie Culturală.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+      "comentariu": "La voi cum îi zicea?",
+      "instagram": {
+        "stare": "aprobat",
+        "publicat_la": null,
+        "link": null
+      },
+      "coperta": "media/coperti/coperta-fierul.jpg",
+      "surse": [
+        "https://www.muzeulreghin.ro/colectia-de-fiare-de-calcat/",
+        "https://artsandculture.google.com/asset/flat-iron-unknown/QAG4urBNArimJg",
+        "https://ditsong.org.za/en/charcoal-funnel-irons/"
+      ]
+    },
+    {
+      "id": "zi-0114-mamaliga",
+      "tip": "reel",
+      "rubrica": "De unde vine?",
+      "fisier": "media/reel-zi-01-14-mamaliga.mp4",
+      "ai": true,
+      "stare": "aprobat",
+      "zi": "2027-01-14",
+      "data_minima": "2027-01-14",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "Ștefan cel Mare n-a mâncat mămăligă de porumb. Nu avea cum: porumbul vine din America și ajunge pe ogoarele noastre abia prin anii 1600, la o sută de ani după moartea lui.\n\nPână atunci, mămăliga se făcea din mei.\n\nSurse: Alex Drace-Francis, „The Making of Mămăligă” (CEU Press, 2022); Adevărul.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+      "comentariu": "La voi în casă cu ce se mânca?",
+      "instagram": {
+        "stare": "aprobat",
+        "publicat_la": null,
+        "link": null
+      },
+      "coperta": "media/coperti/coperta-mamaliga.jpg",
+      "surse": [
+        "https://www.aup.nl/en/book/9789633865835"
+      ]
+    },
+    {
+      "id": "zi-0116-cheia",
+      "tip": "reel",
+      "rubrica": "Cum era?",
+      "fisier": "media/reel-zi-01-16-cheia-de-gat.mp4",
+      "ai": true,
+      "stare": "aprobat",
+      "zi": "2027-01-16",
+      "data_minima": "2027-01-16",
+      "publicat_la": null,
+      "link": null,
+      "descriere": "Aveai 7 ani și cheia casei la gât, pe un elastic, ascunsă sub uniformă.\n\nPărinții erau la lucru până seara, iar spatele blocului era al copiilor. Cea mai mare spaimă? Să pierzi cheia.\n\nSurse: Codruța Pohrib, „Romania's Latchkey Kids” (teză, Universitatea Maastricht); Jurnalul Național; Europa Liberă.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+      "comentariu": "Voi pe unde o pierdeați?",
+      "instagram": {
+        "stare": "aprobat",
+        "publicat_la": null,
+        "link": null
+      },
+      "coperta": "media/coperti/coperta-cheia-de-gat.jpg",
+      "surse": [
+        "https://cris.maastrichtuniversity.nl/en/publications/romanias-latchkey-kids-generational-nostalgia-and-memory-politics/",
+        "https://jurnalul.ro/campaniile-jurnalul/cu-cheia-de-gat/copilarie-cu-cheia-de-gat-14456.html"
+      ]
     }
   ],
   "instagram": {

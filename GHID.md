@@ -72,6 +72,15 @@ Reel-uri zilnice de tip „Cine e?” pe hartă cusută, pentru pagina de Facebo
 ## Loturile de aprobat (din 2 ianuarie)
 Agentul „Producătorul” lucrează marțea și joia și pregătește lotul de duminică până sâmbătă. Lotul stă pe ramura `de-aprobat`, în `lot/<data duminicii>/`: filmele, copertele și `lot.json` (aceleași câmpuri ca în `coada.json`, cu starea `de_aprobat`, plus `surse` și `de_verificat`). Mementourile de vineri și sâmbătă i le arată lui Ionuț. Numai după „Aprobat” de la el fișierele se copiază pe `main`, în `media/` și `media/coperti/`, iar postările intră în `coada.json`.
 
+## YouTube Shorts (din 10 ianuarie 2027, cerut de Ionuț pe 2 ianuarie)
+- Canal: „Firul Istoriei”, @firul.istoriei2027, id `UCDQkvn89PFxSTBnhzTUQwDw`. Conexiunea Composio: `firul-istoriei-youtube`. Nu se publică niciodată pe alt canal.
+- Publică agentul „YouTube Shorts”, zilnic la 10:24, pentru că limita zilnică YouTube a aplicației Composio se resetează la 10:00 și seara poate fi consumată. Facebook și Instagram rămân la 18:32.
+- Fiecare reel are în `coada.json` și `lot.json` câmpul `youtube`: `stare`, `titlu`, `video_id`, `publicat_la`, `link`. Se publică numai cu `stare` = `aprobat`. Lipsa câmpului înseamnă că nu e aprobat acolo.
+- Titlul: cel mult 100 de caractere, ca o întrebare sau o promisiune pe care ar căuta-o cineva; începe cu rubrica sau cu subiectul; nu dezvăluie răspunsul la „Cine e?”; fără majuscule stridente și fără promisiuni neacoperite.
+- Filmul, descrierea și comentariul sunt aceleași ca pe Facebook. Descrierea conține „Realizat cu AI”.
+- „Aprobat tot” acoperă Facebook, Instagram și YouTube, dacă titlul de YouTube i-a fost arătat lui Ionuț. Rezervele nu se publică pe YouTube.
+- Cifrele de pe YouTube se țin separat de Facebook și Instagram.
+
 ## Cum se publică
 Task programat „Postare zilnică pe Facebook”, zilnic la 18:32 (Europe/Bucharest). Citește `coada.json` de pe ramura main:
 1. întâi postarea `aprobat` cu `zi` = data de azi;

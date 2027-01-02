@@ -1,0 +1,245 @@
+{
+ "acum100": {
+  "durata": 17,
+  "start": [
+   2.8,
+   5.9,
+   9.4,
+   12.6
+  ],
+  "carlig": [
+   "Cum era o zi",
+   "acum 100 de ani?"
+  ],
+  "placa": "ROMÂNIA, 1927",
+  "fise": [
+   {
+    "art": "sat",
+    "et": "UNDE STĂTEAU",
+    "mare": "La sat",
+    "t": [
+     "Cam 8 din 10 oameni",
+     "trăiau la țară."
+    ]
+   },
+   {
+    "art": "paine",
+    "et": "CÂT COSTA PÂINEA",
+    "mare": "9 lei kilogramul",
+    "t": [
+     "Carnea de porc era",
+     "de aproape 6 ori mai scumpă."
+    ],
+    "loc": "prețuri din București"
+   },
+   {
+    "art": "radio",
+    "et": "CE ASCULTAU LA RADIO",
+    "mare": "Aproape nimic",
+    "t": [
+     "Radio București",
+     "pornea abia în 1928."
+    ]
+   },
+   {
+    "art": "tramvai",
+    "et": "CU CE MERGEAU",
+    "mare": "Tramvai cu cai",
+    "t": [
+     "În București încă mai mergea.",
+     "Ultimul a dispărut în 1929."
+    ]
+   }
+  ],
+  "rubrica": "CUM ERA?",
+  "coperta": [
+   "tramvai",
+   3,
+   "Cum era?",
+   "acum 100 de ani"
+  ]
+ },
+ "cheia": {
+  "durata": 17,
+  "start": [
+   2.8,
+   6.0,
+   9.2,
+   12.6
+  ],
+  "intro": "gat",
+  "muzica": "muzica_17s_cheia.wav",
+  "carlig": [
+   "Aveai 7 ani și",
+   "cheia casei la gât."
+  ],
+  "rubrica": "CUM ERA?",
+  "placa": "ANII ’70–’80",
+  "fise": [
+   {
+    "art": "uniforma",
+    "et": "CUM O PURTAI",
+    "mare": "Pe un elastic",
+    "t": [
+     "De obicei, ascunsă",
+     "sub uniformă."
+    ]
+   },
+   {
+    "art": "bucatarie",
+    "et": "CINE TE AȘTEPTA ACASĂ",
+    "mare": "Nimeni",
+    "t": [
+     "Părinții erau la lucru",
+     "până seara."
+    ]
+   },
+   {
+    "art": "joaca",
+    "et": "DUPĂ LECȚII",
+    "mare": "În spatele blocului",
+    "t": [
+     "La elastic și pe bara",
+     "de bătut covoare."
+    ]
+   },
+   {
+    "art": "pierdut",
+    "et": "CEA MAI MARE SPAIMĂ",
+    "mare": "Ai pierdut cheia",
+    "t": [
+     "Așteptai în fața blocului",
+     "până veneau ai tăi."
+    ]
+   }
+  ],
+  "coperta": [
+   "gat",
+   0.6,
+   "Cum era?",
+   "cheia de gât"
+  ]
+ },
+ "fier": {
+  "durata": 17,
+  "start": [
+   2.8,
+   6.0,
+   9.2,
+   12.6
+  ],
+  "muzica": "muzica_17s_baza.wav",
+  "intro": "ghici",
+  "rubrica": "CE E ASTA?",
+  "placa": "CE E ASTA?",
+  "carlig": [
+   "Are coș, dar nu e casă.",
+   "Are jar, dar nu e sobă."
+  ],
+  "coperta": [
+   "ghici",
+   0.6,
+   "Ce e asta?",
+   "are coș, dar nu e casă"
+  ],
+  "fise": [
+   {
+    "art": "leagan",
+    "et": "INDICIU",
+    "mare": "Îl legănai",
+    "t": [
+     "ca să se încingă jarul.",
+     "Ați ghicit?"
+    ]
+   },
+   {
+    "art": "jar",
+    "et": "RĂSPUNS",
+    "mare": "Fierul cu cărbuni",
+    "t": [
+     "Jarul stătea înăuntru,",
+     "sub capac."
+    ]
+   },
+   {
+    "art": "cos",
+    "et": "LA CE ERA COȘUL",
+    "mare": "Ducea fumul",
+    "t": [
+     "departe de",
+     "cămașa albă."
+    ]
+   },
+   {
+    "art": "raft",
+    "et": "FOLOSIT PÂNĂ PRIN",
+    "mare": "Anii ’60–’70",
+    "t": [
+     "În Ardeal îi ziceau",
+     "„ticlăzeu” sau „bighilău”."
+    ]
+   }
+  ]
+ },
+ "mamaliga": {
+  "durata": 17,
+  "start": [
+   2.8,
+   6.0,
+   9.2,
+   12.6
+  ],
+  "muzica": "muzica_17s_baza.wav",
+  "intro": "stefan",
+  "rubrica": "DE UNDE VINE?",
+  "placa": "DE UNDE VINE?",
+  "carlig": [
+   "Ștefan cel Mare n-a mâncat",
+   "mămăligă de porumb."
+  ],
+  "coperta": [
+   "ata",
+   0.3,
+   "De unde vine?",
+   "mămăliga"
+  ],
+  "fise": [
+   {
+    "art": "corabie",
+    "et": "DE UNDE VINE PORUMBUL",
+    "mare": "Din America",
+    "t": [
+     "În Europa ajunge",
+     "abia după 1492."
+    ]
+   },
+   {
+    "art": "porumb",
+    "et": "CÂND AJUNGE LA NOI",
+    "mare": "Prin anii 1600",
+    "t": [
+     "Ștefan murise",
+     "în 1504."
+    ]
+   },
+   {
+    "art": "mei",
+    "et": "ȘI PÂNĂ ATUNCI?",
+    "mare": "Mămăligă de mei",
+    "t": [
+     "O cereală",
+     "cu boabe mărunte."
+    ]
+   },
+   {
+    "art": "ata",
+    "et": "CUM SE TAIE",
+    "mare": "Cu ața",
+    "t": [
+     "Pe fundul de lemn,",
+     "ca la bunica."
+    ]
+   }
+  ]
+ }
+}

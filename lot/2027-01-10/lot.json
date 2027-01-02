@@ -1,0 +1,85 @@
+{
+ "lot": "2027-01-10",
+ "postari": [
+  {
+   "id": "zi-0112-fier",
+   "tip": "reel",
+   "rubrica": "Ce e asta?",
+   "fisier": "reel-zi-01-12-fierul.mp4",
+   "ai": true,
+   "stare": "de_aprobat",
+   "zi": "2027-01-12",
+   "data_minima": "2027-01-12",
+   "publicat_la": null,
+   "link": null,
+   "descriere": "Are coș, dar nu e casă. Are jar, dar nu e sobă. Ce e?\n\nÎl umpleai cu jar, îl legănai ca să se încingă, iar coșul ducea fumul departe de cămașă. În Ardeal îi ziceau „ticlăzeu” sau „bighilău”.\n\nSurse: Muzeul Etnografic Reghin; Muzeul Național al Țăranului Român; Ditsong, Muzeul Național de Istorie Culturală.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+   "comentariu": "La voi cum îi zicea?",
+   "instagram": {
+    "stare": "de_aprobat",
+    "publicat_la": null,
+    "link": null
+   },
+   "coperta": "coperta-fierul.jpg",
+   "surse": [
+    "https://www.muzeulreghin.ro/colectia-de-fiare-de-calcat/",
+    "https://artsandculture.google.com/asset/flat-iron-unknown/QAG4urBNArimJg",
+    "https://ditsong.org.za/en/charcoal-funnel-irons/"
+   ],
+   "de_verificat": [],
+   "nota": "Văzut de Ionuț pe 2 ianuarie, fără corecturi. Nu se reface."
+  },
+  {
+   "id": "zi-0114-mamaliga",
+   "tip": "reel",
+   "rubrica": "De unde vine?",
+   "fisier": "reel-zi-01-14-mamaliga.mp4",
+   "ai": true,
+   "stare": "de_aprobat",
+   "zi": "2027-01-14",
+   "data_minima": "2027-01-14",
+   "publicat_la": null,
+   "link": null,
+   "descriere": "Ștefan cel Mare n-a mâncat mămăligă de porumb. Nu avea cum: porumbul vine din America și ajunge pe ogoarele noastre abia prin anii 1600, la o sută de ani după moartea lui.\n\nPână atunci, mămăliga se făcea din mei.\n\nSurse: Alex Drace-Francis, „The Making of Mămăligă” (CEU Press, 2022); Adevărul.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+   "comentariu": "La voi în casă cu ce se mânca?",
+   "instagram": {
+    "stare": "de_aprobat",
+    "publicat_la": null,
+    "link": null
+   },
+   "coperta": "coperta-mamaliga.jpg",
+   "surse": [
+    "https://www.aup.nl/en/book/9789633865835"
+   ],
+   "de_verificat": [
+    "Chipul lui Ștefan: de comparat cu un portret de epocă (fără barbă, cu mustață)"
+   ],
+   "nota": "Văzut de Ionuț pe 2 ianuarie, fără corecturi. Nu se reface."
+  },
+  {
+   "id": "zi-0116-cheia",
+   "tip": "reel",
+   "rubrica": "Cum era?",
+   "fisier": "reel-zi-01-16-cheia-de-gat.mp4",
+   "ai": true,
+   "stare": "de_aprobat",
+   "zi": "2027-01-16",
+   "data_minima": "2027-01-16",
+   "publicat_la": null,
+   "link": null,
+   "descriere": "Aveai 7 ani și cheia casei la gât, pe un elastic, ascunsă sub uniformă.\n\nPărinții erau la lucru până seara, iar spatele blocului era al copiilor. Cea mai mare spaimă? Să pierzi cheia.\n\nSurse: Codruța Pohrib, „Romania's Latchkey Kids” (teză, Universitatea Maastricht); Jurnalul Național; Europa Liberă.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+   "comentariu": "Voi pe unde o pierdeați?",
+   "instagram": {
+    "stare": "de_aprobat",
+    "publicat_la": null,
+    "link": null
+   },
+   "coperta": "coperta-cheia-de-gat.jpg",
+   "surse": [
+    "https://cris.maastrichtuniversity.nl/en/publications/romanias-latchkey-kids-generational-nostalgia-and-memory-politics/",
+    "https://jurnalul.ro/campaniile-jurnalul/cu-cheia-de-gat/copilarie-cu-cheia-de-gat-14456.html"
+   ],
+   "de_verificat": [],
+   "nota": "Văzut de Ionuț pe 2 ianuarie, fără corecturi. Nu se reface."
+  }
+ ]
+}

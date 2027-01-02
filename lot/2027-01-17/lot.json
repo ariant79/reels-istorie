@@ -1,0 +1,32 @@
+{
+ "lot": "2027-01-17",
+ "postari": [
+  {
+   "id": "zi-0123-acum100",
+   "tip": "reel",
+   "rubrica": "Cum era?",
+   "fisier": "reel-zi-01-23-acum-100-de-ani.mp4",
+   "ai": true,
+   "stare": "de_aprobat",
+   "zi": "2027-01-23",
+   "data_minima": "2027-01-23",
+   "publicat_la": null,
+   "link": null,
+   "descriere": "Cum era o zi acum 100 de ani?\n\nCei mai mulți români trăiau la sat. La București, kilogramul de pâine costa puțin peste 9 lei, iar cel de carne de porc, aproape 54. Radio București încă nu pornise, iar pe unele străzi tramvaiul era tras de cai.\n\nSurse: recensământul din 1930; V. Axenciuc, „Evoluția economică a României”, vol. III; Radio România; Gândul.\n\nRealizat cu AI\n\n#firulistoriei #istorie #romania",
+   "comentariu": "Ce v-au povestit bunicii despre vremea aceea?",
+   "instagram": {
+    "stare": "de_aprobat",
+    "publicat_la": null,
+    "link": null
+   },
+   "coperta": "coperta-acum-100-de-ani.jpg",
+   "surse": [
+    "https://ince.ro/Biblioteci/Evolutiaeconomicavol.III-final.pdf"
+   ],
+   "de_verificat": [
+    "Tramvaiul: de comparat cu fotografii de arhivă"
+   ],
+   "nota": "Văzut de Ionuț pe 2 ianuarie, fără corecturi. Nu se reface."
+  }
+ ]
+}

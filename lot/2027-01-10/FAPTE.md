@@ -11,3 +11,5 @@
 - **Szathmári**: n. 11 ianuarie 1812, Cluj; m. 1887, București. Sursele diferă la ziua morții (3 iunie sau 3 iulie): pe fișă apare doar anul. „Printre primii fotografi de război”, nu „primul”. Surse: RIHA Journal (Heidelberg), TVR Info.
 - **Weissmuller**: n. 2 iunie 1904, Freidorf, azi în Timișoara, într-o familie de șvabi bănățeni; m. 20 ianuarie 1984, Acapulco. Cinci medalii olimpice de aur la înot. Surse: Olympedia, ABC News/AP. Nu se desenează personajul Tarzan.
 - **Eminescu**: 15 ianuarie 1850, Botoșani, în registrul bisericii Uspenia; în registrul Junimii și-a trecut singur 20 decembrie 1849. Subiect disputat: ambele date, fără verdict. Surse: Euronews România, Univ. Danubius.
+
+- **Moisil, reverificat pe 2 ianuarie**: indiciul corect e „părintele informaticii românești” (nu „părintele informaticii”). Primul calculator românesc, CIFA-1 (1957), e al lui Victor Toma; Moisil a fondat în 1962 Centrul de Calcul al Universității din București. Cârligul rămâne, la figurat. Surse în plus: Academia Română, Adevărul.

@@ -2,6 +2,36 @@
  "lot": "2027-01-10",
  "postari": [
   {
+   "id": "zi-0110-moisil",
+   "tip": "reel",
+   "rubrica": "Cine e?",
+   "fisier": "reel-zi-01-10-moisil.mp4",
+   "ai": true,
+   "stare": "de_aprobat",
+   "zi": "2027-01-10",
+   "data_minima": "2027-01-10",
+   "publicat_la": null,
+   "link": null,
+   "descriere": "10 ianuarie 1906: la Tulcea se naște matematicianul care a adus România la calculator. Cine e?\n\nPrimul calculator românesc l-a construit Victor Toma, în 1957. Personajul nostru i-a îndemnat pe studenții de la matematică să învețe programare, iar în 1962 a fondat Centrul de Calcul al Universității din București, primul din țară.\n\nSurse: MacTutor (Universitatea St Andrews); IEEE Computer Society; Academia Română.\n\nRealizat cu AI\n\n#saintamplatazi #firulistoriei #istorie #romania",
+   "comentariu": "Care a fost primul calculator la care ați lucrat?",
+   "instagram": {
+    "stare": "de_aprobat",
+    "publicat_la": null,
+    "link": null
+   },
+   "coperta": "coperta-moisil.jpg",
+   "surse": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Moisil.html",
+    "https://www.computer.org/profiles/grigore-moisil",
+    "https://acad.ro/ProiectEditorial2021/pdf/s14/S14-IT-Istoric.pdf",
+    "https://adevarul.ro/stiri-locale/tulcea/aniversare-109-ani-de-la-nasterea-tulceanului-1591640.html"
+   ],
+   "de_verificat": [
+    "Dacă indiciul e destul de ușor (7 din 10 oameni)"
+   ],
+   "nota": "Test; durata se confirmă marți"
+  },
+  {
    "id": "zi-0112-fier",
    "tip": "reel",
    "rubrica": "Ce e asta?",

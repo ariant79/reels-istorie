@@ -12,7 +12,7 @@ await p.goto(pathToFileURL(path.join(D,html)).href);await p.evaluate(()=>window.
 const rapid=n=>{const t=n/30;return 30*(t<3?t*1.7:t+2.1)};const cadru=async n=>Buffer.from(await p.evaluate(n=>frame(n),n),'base64');
 if(mod.startsWith('foto')){for(const t of rest)fs.writeFileSync(`iesire/${K}_${t}.jpg`,await cadru(mod=='foto11'?rapid(t*30):Math.round(t*30)))}
 else{const s=rest[0]=='14'?14:11,v=`iesire/tmp_${K}.mp4`,o=`iesire/${K}-${s}s.mp4`;
- const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-crf','17','-preset','veryfast','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',v],{stdio:['pipe','inherit','inherit']});
+ const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-crf','20','-maxrate','6800k','-bufsize','9000k','-preset','slow','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',v],{stdio:['pipe','inherit','inherit']});
  for(let n=0;n<s*30;n++){if(!ff.stdin.write(await cadru(s==11?rapid(n):n)))await new Promise(r=>ff.stdin.once('drain',r))}
  ff.stdin.end();if(await new Promise(r=>ff.on('close',r)))process.exit(1);
  spawnSync('ffmpeg',['-y','-loglevel','error','-i',v,'-i',`muzica_${s}s.wav`,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',o],{stdio:'inherit'});fs.unlinkSync(v);console.log('gata',o)}

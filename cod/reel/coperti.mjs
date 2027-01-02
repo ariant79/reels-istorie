@@ -3,7 +3,7 @@
 import {chromium} from 'playwright-core';import fs from 'fs';import path from 'path';import {fileURLToPath,pathToFileURL} from 'url';
 const D=path.dirname(fileURLToPath(import.meta.url));process.chdir(D);fs.mkdirSync('iesire',{recursive:true});
 // randul care se schimba: data zilei; la rezerve, tema
-const RAND={radu:'2 ianuarie',tolkien:'3 ianuarie',poni:'4 ianuarie',culianu:'5 ianuarie',heliade:'6 ianuarie',haskil:'7 ianuarie',maniu:'8 ianuarie',manoliu:'9 ianuarie',nadia:'din sport',brancusi:'din artă'};
+const RAND={radu:'2 ianuarie',tolkien:'3 ianuarie',poni:'4 ianuarie',culianu:'5 ianuarie',heliade:'6 ianuarie',haskil:'7 ianuarie',maniu:'8 ianuarie',manoliu:'9 ianuarie',moisil:'10 ianuarie',nadia:'din sport',brancusi:'din artă'};
 const E=JSON.parse(fs.readFileSync('episoade.json')),cer=process.argv.slice(2),L=cer.length?cer:Object.keys(RAND);
 const js=['d3-color.min.js','d3-interpolate.min.js','d3-array.min.js','d3-geo.min.js','map8.js','globe.js'];
 fs.writeFileSync('_coperti.html','<!doctype html><meta charset=utf-8><link rel=stylesheet href=fonts.css><body><canvas id=c width=1080 height=1920></canvas>'+js.map(x=>`<script src=${x}></script>`).join('')+`<script>window.CFG=${JSON.stringify(E.radu)}</script><script src=solo.js></script>`);

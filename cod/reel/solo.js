@@ -154,11 +154,11 @@ function build(){
  Q.forEach((q,i)=>{if(!q.nou)return;
   {const p=patch(980,390),g=p.g,c=p.m+490,sz=Math.min(...q.carlig.map(r=>{let z=100;do{g.font=F(z);if(g.measureText(r).width<=890)break;z-=2}while(z>50);return z}));
    g.drawImage(G.thin,c-283,p.m+30);T(g,q.carlig[0],c,p.m+166,F(sz),C.ink);T(g,q.carlig[1],c,p.m+166+sz*1.12,F(sz),C.ink);T(g,'CINE E?',c,p.m+352,FS(50),C.red,'center',8);G.qp[i][0]=p}
-  {const w=650,p=patch(w,176,{edge:C.ochre});T(p.g,'INDICIU',p.m+w/2,p.m+54,FS(34),'#8A5E10','center',5);T(p.g,q.h,p.m+w/2,p.m+134,fit(p.g,q.h,w-60,s=>F(s,900,'italic'),76),C.ink);q.hp=p}
+  {const w=650,p=patch(w,q.h2?236:176,{edge:C.ochre});T(p.g,'INDICIU',p.m+w/2,p.m+54,FS(34),'#8A5E10','center',5);const z=fit(p.g,q.h,w-60,s=>F(s,900,'italic'),76);T(p.g,q.h,p.m+w/2,p.m+(q.h2?124:134),z,C.ink);if(q.h2)T(p.g,q.h2,p.m+w/2,p.m+194,z,C.ink);q.hp=p}
   if(q.variante)q.vp=q.variante.map((v,j)=>{const w=650,p=patch(w,112,{edge:C.ochre}),g=p.g;T(g,'ABC'[j],p.m+62,p.m+78,F(66),C.red);T(g,v,p.m+116,p.m+75,fit(g,v,w-150,s=>F(s,700),54),C.ink,'left');return p});
   {const p=patch(880,1060),g=p.g,m=p.m,c=m+440;g.drawImage(G.art[q.art],c-203,m+40);T(g,q.n,c,m+540,fit(g,q.n,800,s=>F(s),104),C.red);
    T(g,q.viata,c,m+602,fit(g,q.viata,800,s=>F(s,500),42),C.ink);g.drawImage(G.thin,c-283,m+634);T(g,'ȘTIAI?',c,m+752,FS(36),C.red,'center',6);q.card=p}
-  {const[cv2,g]=mk(880,250),sz=Math.min(...q.surpriza.map(r=>{let z=84;do{g.font=F(z,900,'italic');if(g.measureText(r).width<=800)break;z-=2}while(z>46);return z}));
+  {const[cv2,g]=mk(880,250),sz=Math.min(...q.surpriza.map(r=>{let z=84;do{g.font=F(z,900,'italic');if(g.measureText(r).width<=750)break;z-=2}while(z>46);return z}));
    q.surpriza.forEach((r,j)=>T(g,r,440,96+j*sz*1.16,F(sz,900,'italic'),C.ink));q.sp={c:cv2}}
  });
  // flights

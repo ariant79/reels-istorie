@@ -616,6 +616,7 @@
   "ghicit": "L-ai ghicit?",
   "n": "Grigore Moisil",
   "h": "părintele informaticii",
+  "h2": "românești",
   "art": "calculator",
   "st": [
    {
@@ -633,6 +634,7 @@
     "l": "MOARTE",
     "y": "1973",
     "c": "red",
+    "s": 1,
     "ll": [
      -75.7,
      45.42
@@ -667,15 +669,15 @@
    [
     "CANADA",
     [
-     -95,
-     58
+     -77,
+     54
     ]
    ],
    [
     "OC. ATLANTIC",
     [
-     -38,
-     34
+     -34,
+     27
     ],
     1
    ],

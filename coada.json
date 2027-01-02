@@ -138,7 +138,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-tolkien.jpg"
+      "coperta": "media/coperti/coperta-tolkien.jpg",
+      "comentariu": "Ați citit cartea sau ați văzut întâi filmul?"
     },
     {
       "id": "zi-0104-poni",
@@ -156,7 +157,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-poni.jpg"
+      "coperta": "media/coperti/coperta-poni.jpg",
+      "comentariu": "Ce profesor de chimie nu ați uitat?"
     },
     {
       "id": "zi-0105-culianu",
@@ -174,7 +176,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-culianu.jpg"
+      "coperta": "media/coperti/coperta-culianu.jpg",
+      "comentariu": "Ce carte v-a schimbat felul de a gândi?"
     },
     {
       "id": "zi-0106-heliade",
@@ -192,7 +195,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-heliade.jpg"
+      "coperta": "media/coperti/coperta-heliade.jpg",
+      "comentariu": "Ce ziar se citea la voi în casă?"
     },
     {
       "id": "zi-0107-haskil",
@@ -210,7 +214,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-haskil.jpg"
+      "coperta": "media/coperti/coperta-haskil.jpg",
+      "comentariu": "A cântat cineva din familie la un instrument?"
     },
     {
       "id": "zi-0108-maniu",
@@ -222,13 +227,14 @@
       "data_minima": "2027-01-08",
       "publicat_la": null,
       "link": null,
-      "descriere": "8 ianuarie 1873: se naște un om politic care avea să conducă guvernul României și să moară în închisoare. Cine e?\n\nL-ai ghicit înainte de indiciu? Scrie în comentarii 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#saintamplatazi #istorie #8ianuarie #maramures #salaj #quiz #AI #Claude",
+      "descriere": "8 ianuarie 1873: se naște unul dintre oamenii Marii Uniri, ajuns apoi de mai multe ori prim-ministru. Cine e?\n\nL-ai ghicit înainte de indiciu? Scrie în comentarii 👇\n\nQuiz realizat cu ajutorul lui Claude: hartă, animație și muzică.\n\n#saintamplatazi #istorie #8ianuarie #maramures #salaj #quiz #AI #Claude",
       "instagram": {
         "stare": "aprobat",
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-maniu.jpg"
+      "coperta": "media/coperti/coperta-maniu.jpg",
+      "comentariu": "Ce vă povesteau bunicii despre anii aceia?"
     },
     {
       "id": "zi-0109-manoliu",
@@ -246,7 +252,8 @@
         "publicat_la": null,
         "link": null
       },
-      "coperta": "media/coperti/coperta-manoliu.jpg"
+      "coperta": "media/coperti/coperta-manoliu.jpg",
+      "comentariu": "Ce sportiv vă ținea cu ochii în televizor?"
     },
     {
       "id": "zi-0110-moisil",

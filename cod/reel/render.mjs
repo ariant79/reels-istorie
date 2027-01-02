@@ -5,7 +5,7 @@ import {chromium} from 'playwright-core';import fs from 'fs';import path from 'p
 const D=path.dirname(fileURLToPath(import.meta.url));process.chdir(D);fs.mkdirSync('iesire',{recursive:true});
 const [,,K,mod='foto',...rest]=process.argv;const E=JSON.parse(fs.readFileSync('episoade.json'));if(!E[K]){console.log('Episoade:',Object.keys(E).join(', '));process.exit(1)}
 const js=['d3-color.min.js','d3-interpolate.min.js','d3-array.min.js','d3-geo.min.js','map8.js','globe.js'];
-const html=`_${K}.html`;fs.writeFileSync(html,'<!doctype html><meta charset=utf-8><link rel=stylesheet href=fonts.css><body style="margin:0;background:#000"><canvas id=c width=1080 height=1920></canvas>'+js.map(x=>`<script src=${x}></script>`).join('')+`<script>window.CFG=${JSON.stringify(E[K])}</script><script src=solo.js></script>`);
+const html=`_${K}.html`;fs.writeFileSync(html,'<!doctype html><meta charset=utf-8><link rel=stylesheet href=fonts.css><body style="margin:0;background:#000"><canvas id=c width=1080 height=1920></canvas>'+js.map(x=>`<script src=${x}></script>`).join('')+`<script>window.CFG=${JSON.stringify({...E[K],sfarsit:(mod=='foto11'||(mod=='video'&&rest[0]!='14'))?13.1:14})}</script><script src=solo.js></script>`);
 const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('EROARE',e.message));
 await p.goto(pathToFileURL(path.join(D,html)).href);await p.evaluate(()=>window.ready);
 // ritmul rapid: primele 5,1 s ale scenei intra in 3 s, restul la viteza normala

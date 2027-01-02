@@ -150,6 +150,17 @@ function build(){
  const v0=[790,180,1500];G.v0=v0;
  // vignette
  {const[c,g]=mk(W,H);const r=g.createRadialGradient(540,900,500,540,960,1250);r.addColorStop(0,'rgba(20,8,0,0)');r.addColorStop(1,'rgba(20,8,0,.5)');g.fillStyle=r;g.fillRect(0,0,W,H);g.fillStyle=WEAVE;g.fillRect(0,0,W,H);G.over=c;}
+ // ---- forma noua (din 10 ianuarie): "nou": 1 in episoade.json
+ Q.forEach((q,i)=>{if(!q.nou)return;
+  {const p=patch(980,390),g=p.g,c=p.m+490,sz=Math.min(...q.carlig.map(r=>{let z=100;do{g.font=F(z);if(g.measureText(r).width<=890)break;z-=2}while(z>50);return z}));
+   g.drawImage(G.thin,c-283,p.m+30);T(g,q.carlig[0],c,p.m+166,F(sz),C.ink);T(g,q.carlig[1],c,p.m+166+sz*1.12,F(sz),C.ink);T(g,'CINE E?',c,p.m+352,FS(50),C.red,'center',8);G.qp[i][0]=p}
+  {const w=650,p=patch(w,176,{edge:C.ochre});T(p.g,'INDICIU',p.m+w/2,p.m+54,FS(34),'#8A5E10','center',5);T(p.g,q.h,p.m+w/2,p.m+134,fit(p.g,q.h,w-60,s=>F(s,900,'italic'),76),C.ink);q.hp=p}
+  if(q.variante)q.vp=q.variante.map((v,j)=>{const w=650,p=patch(w,112,{edge:C.ochre}),g=p.g;T(g,'ABC'[j],p.m+62,p.m+78,F(66),C.red);T(g,v,p.m+116,p.m+75,fit(g,v,w-150,s=>F(s,700),54),C.ink,'left');return p});
+  {const p=patch(880,1060),g=p.g,m=p.m,c=m+440;g.drawImage(G.art[q.art],c-203,m+40);T(g,q.n,c,m+540,fit(g,q.n,800,s=>F(s),104),C.red);
+   T(g,q.viata,c,m+602,fit(g,q.viata,800,s=>F(s,500),42),C.ink);g.drawImage(G.thin,c-283,m+634);T(g,'ȘTIAI?',c,m+752,FS(36),C.red,'center',6);q.card=p}
+  {const[cv2,g]=mk(880,250),sz=Math.min(...q.surpriza.map(r=>{let z=84;do{g.font=F(z,900,'italic');if(g.measureText(r).width<=800)break;z-=2}while(z>46);return z}));
+   q.surpriza.forEach((r,j)=>T(g,r,440,96+j*sz*1.16,F(sz,900,'italic'),C.ink));q.sp={c:cv2}}
+ });
  // flights
  }
 const CY=900;
@@ -210,6 +221,8 @@ function dash(P,n,k,col){X.lineCap='round';for(let i=0;i<n;i++){const u=(i+.2)/n
 function lbl(e,p,k,side,wide){if(k<=0)return;const o=side*(e.L.h/2+58),lim=e.L.w/2+34,x=cl(p[0]+(e.dx||0),lim,W-lim-(wide?60:0)),y=p[1]+o;X.strokeStyle=C[e.c];X.lineWidth=5;X.setLineDash([9,8]);X.lineCap='round';X.beginPath();X.moveTo(p[0],p[1]+side*26);X.lineTo(x,p[1]+side*(26+34*Math.min(1,k)));X.stroke();X.setLineDash([]);put(e.L,x,y,k,1,side*.012)}
 let V;
 
+let FF=0;// 1 = fundalul trecerii spre inceput, fara fisa
+function fisa(t,q){const sus=q.nou?-1600*Math.pow(pg(t,SF-.5,SF),2):0;put(q.card,540,1010+sus,.6+.4*back(pg(t,TA,TA+.4)),pg(t,TA,TA+.12));if(q.nou&&t>=TA+1.1){const k=pg(t,TA+1.1,TA+1.4);put(q.sp,540,1010+sus+380,.7+.3*back(k),k)}}
 function draw(t){X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;const q=CFG,st=q.st,A=st[0],Z=st[st.length-1],gone=t>=TA?1-out(pg(t,TA,TA+.2)):1;
  if(!V){V={a:d3.interpolateZoom([G.v0[0],G.v0[1],G.v0[2]*.9],[...A.P,A.w||420])};
   if(!q.glob){const xs=st.map(e=>e.P[0]),ys=st.map(e=>e.P[1]);const w=[(Math.min(...xs)+Math.max(...xs))/2+(q.ox||0),(Math.min(...ys)+Math.max(...ys))/2+(q.oy||0),q.w];V.w=w;V.b=d3.interpolateZoom([...A.P,A.w||420],w)}}
@@ -231,10 +244,13 @@ function draw(t){X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;const q=CFG,st=q.st
   const v=t<1.7?V.a(io(pg(t,0,1.25))):V.b(io(pg(t,1.6,2.9)));if(t>2.9)v[2]*=1-.05*pg(t,2.9,14);const S=map(v);X.drawImage(G.over,0,0);const ps=st.map(e=>S(e.P)),n=st.length-1,t0=2.3,t1=4.7;
   if(gone>0){for(let i=0;i<n;i++){const k=pg(t,t0+(t1-t0)*i/n,t0+(t1-t0)*(i+1)/n);if(k<=0)continue;const a=ps[i],b=ps[i+1],L=Math.hypot(b[0]-a[0],b[1]-a[1]),m=[(a[0]+b[0])/2,(a[1]+b[1])/2-L*(q.arc??.12)];dash(u=>[(1-u)**2*a[0]+2*u*(1-u)*m[0]+u*u*b[0],(1-u)**2*a[1]+2*u*(1-u)*m[1]+u*u*b[1]],Math.max(3,Math.round(L/34)),n>1?k:io(k),C.red)}
    st.forEach((e,i)=>{const ti=i?t0+(t1-t0)*i/n-.05:1;const k=back(pg(t,ti,ti+.3))*gone;pin(ps[i],k*(i&&i<n?.72:1),C[e.c],i>0,pg(t,ti+.05,ti+.75)<1&&k>0?pg(t,ti+.05,ti+.75):null);if(e.l)lbl(e,ps[i],back(pg(t,ti+.05,ti+.4))*gone,e.s||-1,1)})}}
- if(t<TA)put(G.qp[0][0],540,330);else put(G.qp[0][1],540,330,1+.06*Math.sin(Math.PI*pg(t,TA,TA+.3)));
+ if(t<TA||FF)put(G.qp[0][0],540,q.nou?350:330);else put(G.qp[0][1],540,330,1+.06*Math.sin(Math.PI*pg(t,TA,TA+.3)));
  if(t>=5.1&&t<TA)clock(t-5.2);
- put(q.hp,q.h.length>14?620:545,1435,back(pg(t,7,7.35))*gone);
- if(t>=TA)put(q.card,540,1010,.6+.4*back(pg(t,TA,TA+.4)),pg(t,TA,TA+.12));
+ if(q.nou){if(q.vp)q.vp.forEach((p,j)=>put(p,645,1290+j*135,back(pg(t,5.15+j*.12,5.45+j*.12))*gone));else put(q.hp,645,1425,back(pg(t,6.1,6.45))*gone)}
+ else put(q.hp,q.h.length>14?620:545,1435,back(pg(t,7,7.35))*gone);
+ if(t>=TA&&!FF)fisa(t,q);
 }
+const SF=(CFG.sfarsit||14)-1/FPS;
 window.ready=(async()=>{await Promise.all(['900 40px Aleg','700 40px Aleg','500 40px Aleg','italic 900 40px Aleg','italic 700 40px Aleg','italic 500 40px Aleg','700 40px AlegS','800 40px AlegS'].map(f=>document.fonts.load(f,'aăâîșțȚȘ')));build();return TOTAL})();
-window.frame=(n,q=.92)=>{sd=7;draw(n/FPS);return cv.toDataURL('image/jpeg',q).slice(23)};
+window.frame=(n,q=.92)=>{const t=n/FPS,u=CFG.nou?pg(t,SF-.5,SF):0;sd=7;FF=u>0?1:0;draw(t);FF=0;
+ if(u>0){const[c,g]=mk(W,H);g.drawImage(cv,0,0);sd=7;draw(0);X.setTransform(1,0,0,1,0,0);X.globalAlpha=1-io(u);X.drawImage(c,0,0);X.globalAlpha=1;fisa(t,CFG)}return cv.toDataURL('image/jpeg',q).slice(23)};

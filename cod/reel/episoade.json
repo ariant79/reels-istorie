@@ -191,7 +191,7 @@
   "titlu": "3 IANUARIE · NĂSCUT ACUM 135 DE ANI",
   "ghicit": "L-ai ghicit?",
   "n": "J.R.R. Tolkien",
-  "h": "scriitor",
+  "h": "Inelul",
   "art": "carte",
   "glob": 2,
   "gc": [
@@ -276,7 +276,7 @@
   "titlu": "4 IANUARIE · NĂSCUT ACUM 186 DE ANI",
   "ghicit": "L-ai ghicit?",
   "n": "Petru Poni",
-  "h": "chimist",
+  "h": "un institut din Iași",
   "art": "retorta",
   "w": 260,
   "oy": 14,
@@ -319,7 +319,7 @@
   "titlu": "5 IANUARIE · NĂSCUT ACUM 77 DE ANI",
   "ghicit": "L-ai ghicit?",
   "n": "Ioan Petru Culianu",
-  "h": "istoric al religiilor",
+  "h": "discipolul lui Eliade",
   "art": "astre",
   "glob": 1,
   "gc": [
@@ -396,7 +396,7 @@
   "titlu": "6 IANUARIE · NĂSCUT ACUM 225 DE ANI",
   "ghicit": "L-ai ghicit?",
   "n": "Ion Heliade Rădulescu",
-  "h": "scriitor",
+  "h": "Curierul românesc",
   "art": "litere",
   "w": 400,
   "oy": 20,
@@ -439,7 +439,7 @@
   "titlu": "7 IANUARIE · NĂSCUTĂ ACUM 132 DE ANI",
   "ghicit": "Ai ghicit-o?",
   "n": "Clara Haskil",
-  "h": "pianistă",
+  "h": "Mozart la pian",
   "art": "pian",
   "w": 2700,
   "oy": 60,
@@ -481,7 +481,7 @@
   "titlu": "8 IANUARIE · NĂSCUT ACUM 154 DE ANI",
   "ghicit": "L-ai ghicit?",
   "n": "Iuliu Maniu",
-  "h": "prim-ministru",
+  "h": "Unirea din 1918",
   "art": "gratii",
   "w": 430,
   "oy": 30,
@@ -615,7 +615,7 @@
   ],
   "ghicit": "L-ai ghicit?",
   "n": "Grigore Moisil",
-  "h": "matematician",
+  "h": "părintele informaticii",
   "art": "calculator",
   "st": [
    {
@@ -686,6 +686,12 @@
      27
     ]
    ]
+  ],
+  "nou": 1,
+  "viata": "Tulcea, 1906 – Ottawa, 1973",
+  "surpriza": [
+   "Premiat în S.U.A.",
+   "la 23 de ani după moarte."
   ]
  },
  "szathmari": {
@@ -710,8 +716,7 @@
     "p": "bucuresti",
     "l": "MOARTE",
     "y": "1887",
-    "c": "red",
-    "s": 1
+    "c": "red"
    }
   ],
   "randuri": [
@@ -733,7 +738,18 @@
    "din lume: Războiul Crimeii."
   ],
   "w": 760,
-  "oy": -45
+  "oy": -45,
+  "nou": 1,
+  "variante": [
+   "Theodor Aman",
+   "Carol Popp de Szathmári",
+   "Nicolae Grigorescu"
+  ],
+  "viata": "Cluj, 1812 – București, 1887",
+  "surpriza": [
+   "Printre primii fotografi",
+   "de război din lume."
+  ]
  },
  "weissmuller": {
   "titlu": "CINE E?",

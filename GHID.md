@@ -31,6 +31,23 @@ Reel-uri zilnice de tip „Cine e?” pe hartă cusută, pentru pagina de Facebo
 - **Măsurarea:** la 48 de ore: distribuiri la 1.000 de vizualizări, urmăritori noi, timp mediu. Pe 1 februarie se scoate rubrica cea mai slabă.
 - Reel-urile din 2–9 ianuarie rămân cum au fost aprobate. Primul lot: `claude/LOT-10-16-IANUARIE.md` (în proiectul Claude, nu în acest depozit).
 
+## Rubricile cu scene animate (12 decizii confirmate de Ionuț pe 2 ianuarie)
+1. „Cum era?” e rubrica scenelor cusute animate. „Acum 100 de ani” e o temă din ea, nu o rubrică nouă.
+2. Cele trei reel-uri de probă „Cum era?” au 17 secunde. Dacă lumea pleacă înainte de final, următorul are trei scene în loc de patru.
+3. „Tu” la ce a trăit publicul („Aveai 7 ani”), „ei” la ce e mai vechi („Unde stăteau”).
+4. Coperta: plăcuța „FIRUL ISTORIEI”, numele rubricii și tema, peste o scenă din reel. „Cine e?” păstrează coperta cu hartă.
+5. Calendar „Cum era?”: 16 ianuarie „Cheia de gât”, 23 ianuarie „Acum 100 de ani”.
+6. 30 ianuarie: „Coada la lapte”, dacă există surse bune; altfel, altă amintire propusă lui Ionuț.
+7. „Cine e?” rămâne pe hartă până la bilanț. „Ce e asta?” și „De unde vine?” pornesc direct în stilul animat.
+8. O cifră apare pe ecran numai cu două surse; un detaliu de viață, cu una.
+9. Comunismul se arată fără „era mai bine” sau „era mai rău”. În comentarii nu ne certăm; se ascund doar jignirile.
+10. Cel mult două runde de corecturi pe reel, apoi pleacă sau se sare. Greșelile de fapt se corectează oricând.
+11. Bilanț pe 1 februarie, pe cele trei reel-uri „Cum era?”: pragul e de 3 distribuiri la 1.000 de vizualizări. Sub prag, se schimbă formatul.
+12. Dacă cel puțin două din trei trec pragul, „Cum era?” apare de două ori pe săptămână, în locul rubricii celei mai slabe.
+
+## Loturile de aprobat (din 2 ianuarie)
+Agentul „Producătorul” lucrează marțea și joia și pregătește lotul de duminică până sâmbătă. Lotul stă pe ramura `de-aprobat`, în `lot/<data duminicii>/`: filmele, copertele și `lot.json` (aceleași câmpuri ca în `coada.json`, cu starea `de_aprobat`, plus `surse` și `de_verificat`). Mementourile de vineri și sâmbătă i le arată lui Ionuț. Numai după „Aprobat” de la el fișierele se copiază pe `main`, în `media/` și `media/coperti/`, iar postările intră în `coada.json`.
+
 ## Cum se publică
 Task programat „Postare zilnică pe Facebook”, zilnic la 18:32 (Europe/Bucharest). Citește `coada.json` de pe ramura main:
 1. întâi postarea `aprobat` cu `zi` = data de azi;
@@ -74,6 +91,15 @@ Oraș nou: se adaugă în lista din `bake.mjs`, apoi `node bake.mjs`. Globul se 
 De verificat la probe: etichetele nu se suprapun cu placa de titlu, cu cronometrul sau între ele. Harta folosește datele Natural Earth din punctul de vedere al Ucrainei, pentru că varianta implicită desenează Crimeea la Rusia.
 
 Muzica e originală: `muzica_11s.py`, `muzica_14s.py` (numpy, scipy).
+
+### Reel cu scene animate (din 2 ianuarie)
+Fișiere: `cumera.js` (scenele), `cumera.json` (textele), `cumera.mjs`, `muzica_17s*.py`.
+```
+node cumera.mjs cheia foto 0 4 8       # probe în iesire/
+node cumera.mjs cheia video            # reel de 17 s
+node cumera.mjs cheia coperta          # coperta
+```
+Episoade: `cheia`, `acum100`, `fier`, `mamaliga`. O scenă nouă = o funcție desenată pe o grilă de 184×160 și trecută în `SC`. Probele se privesc cu ochii: fețe și obiecte care nu se confundă cu fundalul, nimic care să contrazică textul.
 
 Coperta: se adaugă episodul și data în `RAND` din `cod/reel/coperti.mjs`, apoi `node coperti.mjs <episod>`. După aprobare, imaginea se copiază în `media/coperti/` și calea se trece în `coada.json`, la `coperta`.
 

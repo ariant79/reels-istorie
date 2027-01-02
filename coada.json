@@ -279,7 +279,14 @@
         "https://www.computer.org/profiles/grigore-moisil",
         "https://acad.ro/ProiectEditorial2021/pdf/s14/S14-IT-Istoric.pdf",
         "https://adevarul.ro/stiri-locale/tulcea/aniversare-109-ani-de-la-nasterea-tulceanului-1591640.html"
-      ]
+      ],
+      "youtube": {
+        "stare": "de_aprobat",
+        "titlu": "Cine e? Matematicianul care a adus România la calculator",
+        "video_id": null,
+        "publicat_la": null,
+        "link": null
+      }
     },
     {
       "id": "zi-0112-fier",
@@ -304,7 +311,14 @@
         "https://www.muzeulreghin.ro/colectia-de-fiare-de-calcat/",
         "https://artsandculture.google.com/asset/flat-iron-unknown/QAG4urBNArimJg",
         "https://ditsong.org.za/en/charcoal-funnel-irons/"
-      ]
+      ],
+      "youtube": {
+        "stare": "de_aprobat",
+        "titlu": "Ce e asta? Are coș, dar nu e casă. Are jar, dar nu e sobă",
+        "video_id": null,
+        "publicat_la": null,
+        "link": null
+      }
     },
     {
       "id": "zi-0114-mamaliga",
@@ -327,7 +341,14 @@
       "coperta": "media/coperti/coperta-mamaliga.jpg",
       "surse": [
         "https://www.aup.nl/en/book/9789633865835"
-      ]
+      ],
+      "youtube": {
+        "stare": "de_aprobat",
+        "titlu": "De unde vine mămăliga? Ștefan cel Mare n-a mâncat-o din porumb",
+        "video_id": null,
+        "publicat_la": null,
+        "link": null
+      }
     },
     {
       "id": "zi-0116-cheia",
@@ -351,7 +372,14 @@
       "surse": [
         "https://cris.maastrichtuniversity.nl/en/publications/romanias-latchkey-kids-generational-nostalgia-and-memory-politics/",
         "https://jurnalul.ro/campaniile-jurnalul/cu-cheia-de-gat/copilarie-cu-cheia-de-gat-14456.html"
-      ]
+      ],
+      "youtube": {
+        "stare": "de_aprobat",
+        "titlu": "Cheia de gât: copilăria la bloc în anii ’70–’80",
+        "video_id": null,
+        "publicat_la": null,
+        "link": null
+      }
     }
   ],
   "instagram": {

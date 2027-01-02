@@ -104,7 +104,7 @@
     {
       "id": "zi-0103-tolkien",
       "tip": "reel",
-      "fisier": "media/reel-rapid-01-03-tolkien.mp4",
+      "fisier": "media/reel-rapid-01-03-tolkien-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-03",
@@ -122,7 +122,7 @@
     {
       "id": "zi-0104-poni",
       "tip": "reel",
-      "fisier": "media/reel-rapid-01-04-poni.mp4",
+      "fisier": "media/reel-rapid-01-04-poni-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-04",
@@ -140,7 +140,7 @@
     {
       "id": "zi-0105-culianu",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-05-culianu.mp4",
+      "fisier": "media/reel-zi-01-05-culianu-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-05",
@@ -158,7 +158,7 @@
     {
       "id": "zi-0106-heliade",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-06-heliade.mp4",
+      "fisier": "media/reel-zi-01-06-heliade-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-06",
@@ -176,7 +176,7 @@
     {
       "id": "zi-0107-haskil",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-07-haskil.mp4",
+      "fisier": "media/reel-zi-01-07-haskil-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-07",
@@ -194,7 +194,7 @@
     {
       "id": "zi-0108-maniu",
       "tip": "reel",
-      "fisier": "media/reel-zi-01-08-maniu.mp4",
+      "fisier": "media/reel-zi-01-08-maniu-v2.mp4",
       "ai": true,
       "stare": "aprobat",
       "zi": "2027-01-08",
